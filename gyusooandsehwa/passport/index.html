@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="theme-color" content="#faf8f4">
 <title>Wedding Passport · Son Gyusoo &amp; Moon Sehwa</title>
 <meta name="description" content="Wedding Passport of Son Gyusoo &amp; Moon Sehwa — Saturday, January 16, 2027, 12:30 PM, Palace Hall 5F, W Wedding Yangsan">
@@ -462,6 +462,43 @@
   .lid .front { background: radial-gradient(circle at 28% 16%, rgba(255,255,255,0.09), transparent 46%), linear-gradient(45deg, transparent 48.6%, rgba(255,255,255,0.075) 49.6%, rgba(255,255,255,0.075) 50.4%, transparent 51.4%), linear-gradient(-45deg, transparent 48.6%, rgba(255,255,255,0.075) 49.6%, rgba(255,255,255,0.075) 50.4%, transparent 51.4%), linear-gradient(160deg, #1f1f1f, #0b0b0b 62%) !important; background-size: auto, 28px 28px, 28px 28px, auto !important; border-color: rgba(201,176,122,0.5) !important; box-shadow: 0 30px 60px rgba(0,0,0,0.55), inset 0 0 0 6px rgba(201,176,122,0.1) !important; }
   .lid .back { background: #0b0b0b !important; }
   .card, .ac, .bp, .datapage, .exit, .rv, .gb, .pk-row, .gv-panel, .cnt > div, .gb input, .gb textarea, .rv input, .rv select, .seg span, .acct { border-radius: 0 !important; }
+
+  /* ===== 심플 & 세련: 장식은 덜고 여백과 가는 선으로 ===== */
+  html { touch-action: manipulation; }
+  img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; }
+  .clovers { display: none !important; }
+  .wall-grid .wt { cursor: default; }
+  .gilt > .orn, .gilt::before { display: none !important; }
+  .card, .gilt.card, .back-cover { background: #fff !important; border: 1px solid rgba(17,17,17,0.12) !important; box-shadow: none !important; }
+  .bgm-btn { width: 36px; padding: 0 !important; justify-content: center; border-radius: 50% !important; background: rgba(255,255,255,0.86) !important; }
+  .bgm-btn .bgm-t { display: none; }
+  .seat { width: min(248px, 64%) !important; aspect-ratio: auto !important; }
+  .seat-art, .seat-label { display: none !important; }
+  .ife { position: relative !important; left: auto !important; top: auto !important; width: 100% !important; height: auto !important; aspect-ratio: 9 / 16; border-radius: 0 !important; box-shadow: 0 0 0 1px #111, 0 0 0 6px #fff, 0 0 0 7px rgba(17,17,17,0.14) !important; }
+  #seat { margin-bottom: 0 !important; } .seat + * { margin-top: 0 !important; }
+  .k-sub, .k-bus, .k-exp, .k-ktx, .k-air, .k-car, .trv-t, .pk-t { background: none !important; color: #111 !important; border: 1px solid #111 !important; }
+  .pk-note { background: none !important; color: #111 !important; border: 1px solid rgba(17,17,17,0.18) !important; border-left: 2px solid #a8894f !important; font-weight: 500 !important; text-align: left !important; }
+  .acg { text-align: left; border-top: 1px solid rgba(17,17,17,0.14); }
+  .acg:last-of-type { border-bottom: 1px solid rgba(17,17,17,0.14); }
+  .acg > summary { list-style: none; display: flex; align-items: center; gap: 10px; padding: 17px 2px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .acg > summary::-webkit-details-marker { display: none; }
+  .acg > summary b { font-weight: 600; font-size: 0.98rem; color: #111; letter-spacing: 0.02em; }
+  .acg > summary i { margin-left: auto; font-style: normal; font-size: 0.74rem; color: #8a8580; }
+  .acg > summary::after { content: ""; width: 7px; height: 7px; margin: -4px 4px 0 4px; border-right: 1px solid #111; border-bottom: 1px solid #111; transform: rotate(45deg); transition: transform 0.25s ease; }
+  .acg[open] > summary::after { transform: rotate(-135deg); margin-top: 4px; }
+  .acg .ac { margin: 0 0 16px !important; padding: 14px 0 0 !important; border: 0 !important; border-top: 1px solid rgba(17,17,17,0.08) !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; }
+  .acg > summary + .ac { border-top: 0 !important; padding-top: 0 !important; }
+  .acn { display: flex; align-items: center; gap: 10px; margin-top: 2px; }
+  .acn .num { flex: 1; min-width: 0; width: auto !important; margin: 0 !important; }
+  .acn .cp { flex-shrink: 0; height: 30px; padding: 0 12px; border: 1px solid #111; border-radius: 0; background: #111; color: #fff; font: inherit; font-size: 0.76rem; letter-spacing: 0.04em; cursor: pointer; }
+  .ac .bt { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px !important; margin-top: 10px !important; }
+  .ac .bt.pc { grid-template-columns: 1fr; }
+  .ac .bt > :first-child { grid-column: auto !important; }
+  .ac .bt .btn { min-height: 34px !important; padding: 0 2px !important; white-space: nowrap; font-size: 0.74rem !important; font-weight: 500 !important; letter-spacing: 0.02em !important; background: #fff !important; color: #111 !important; border: 1px solid rgba(17,17,17,0.26) !important; box-shadow: none !important; }
+  .ac .bt .btn.solid { background: #111 !important; color: #fff !important; border-color: #111 !important; }
+  .ac .bt .btn.toss::before, .ac .bt .btn.tbank::before, .ac .bt .btn.kakao::before, .ac .bt .btn.kbank::before { content: ""; flex-shrink: 0; width: 6px; height: 6px; margin-right: 6px; border-radius: 50%; background: #0064ff; }
+  .ac .bt .btn.kakao::before, .ac .bt .btn.kbank::before { background: #f2c200; }
+  .gv-note { font-size: 0.76rem !important; }
 </style>
 </head>
 <body class="locked">
@@ -772,15 +809,7 @@
   </section>
 </main>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
-  <button class="x" type="button" id="lbX" aria-label="닫기">×</button>
-  <button class="nav prev" type="button" id="lbP" aria-label="이전 사진">‹</button>
-  <img id="lbImg" alt="">
-  <p id="lbCap"></p>
-  <button class="nav next" type="button" id="lbN" aria-label="다음 사진">›</button>
-</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<div class="clovers" id="clovers" aria-hidden="true"></div>
 <div class="np" id="np">
   <div class="info"><small>NOW BOARDING</small><b id="npText">D-0 · 1.16 SAT</b></div>
   <button class="btn round" type="button" id="npShare" aria-label="청첩장 공유하기">⤴</button>
@@ -916,18 +945,19 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
       '<span class="r3-tag"><b>N° ' + (i + VISA.length + 1) + '</b><i>' + st.k + '</i></span>' +
       '<span class="stamp' + (st.round ? ' round' : '') + '" style="--c:' + st.c + ';--r:' + rr + 'deg;top:' + tp + ';' + side + '"><i>' + st.s + '</i><b>' + st.t + '</b><i>' + st.d + '</i></span>';
   }
-  function openLog(i, el) { last = el; LBL = LOG; show(i); lb.classList.add('on'); $('lbX').focus(); }
   var ring3 = window.Ring3D ? Ring3D({ root: $('r3'), info: $('r3Info'), items: LOG, card: logCard,
-    caption: function (i) { return { e: LOG[i][1], k: koOf(LOG[i][1]) }; }, onOpen: openLog,
-    paused: function () { return lb.classList.contains('on') || document.body.classList.contains('locked'); } }) : null;
-  /* 미리보기: 한 줄 4장, 처음 7장 + 더보기 */
+    caption: function (i) { return { e: LOG[i][1], k: koOf(LOG[i][1]) }; },
+    paused: function () { return document.body.classList.contains('locked'); } }) : null;
+  /* 미리보기: 한 줄 4장, 처음 7장 + 더보기 — 누르면 위 3D 갤러리가 그 사진으로 돌아감 (사진 확대 없음) */
   if (window.Preview4) Preview4({ root: $('pv'), items: LOG, thumb: function (n) { return '../t/' + n + '.jpg'; }, isBW: isBW, first: 7,
-    onOpen: function (i, el) { if (ring3) ring3.goTo(i, true); openLog(i, el); } });
+    onOpen: function (i) {
+      if (!ring3) return;
+      var r = $('r3').getBoundingClientRect(), away = r.top < 0 || r.bottom > innerHeight;
+      if (away) $('r3').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      setTimeout(function () { ring3.goTo(i); }, away ? 380 : 0);
+    } });
 
-  /* 크게 보기 */
-  var lb = $('lb'), cur = 0, last = null, LBL = LOG;
-  function show(i) { cur = (i + LBL.length) % LBL.length; $('lbImg').src = src(LBL[cur][0]); $('lbImg').style.filter = isBW(LBL[cur][0]) ? 'grayscale(1) contrast(1.08) brightness(1.03)' : ''; $('lbImg').alt = LBL[cur][1]; var lc = $('lbCap'); lc.innerHTML = ''; var e1 = document.createElement('span'); e1.className = 'e'; e1.textContent = LBL[cur][1]; var k1 = document.createElement('small'); k1.textContent = koOf(LBL[cur][1]); var c1 = document.createElement('em'); c1.textContent = (cur + 1) + ' / ' + LBL.length; lc.appendChild(e1); lc.appendChild(k1); lc.appendChild(c1); }
-  /* 첫 화면 사진 벽: 청첩장에 나오는 사진 전부 */
+  /* 첫 화면 사진 벽: 청첩장에 나오는 사진 전부 (눌러도 커지지 않음) */
   (function () {
     var g = $('wallGrid'); if (!g) return;
     function fit() { var np = $('np'), hgt = np ? np.offsetHeight : 0; if (hgt) document.documentElement.style.setProperty('--npH', hgt + 'px'); }
@@ -935,23 +965,10 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     var h = '<p class="wall-title"><b>Gyusoo &amp; Sehwa</b><small>2027 · 01 · 16</small></p>';
     PHOTOS.forEach(function (p, i) {
       var d = ((i * 29) % PHOTOS.length) * 16;
-      h += '<button class="wt' + (isBW(p[0]) ? ' bw' : '') + '" type="button" data-w="' + i + '" style="--d:' + d + 'ms" aria-label="' + p[1] + ' 크게 보기"><img src="../t/' + p[0] + '.jpg" alt="" decoding="async"></button>';
+      h += '<span class="wt' + (isBW(p[0]) ? ' bw' : '') + '" style="--d:' + d + 'ms"><img src="../t/' + p[0] + '.jpg" alt="" decoding="async" draggable="false"></span>';
     });
     g.innerHTML = h;
-    g.addEventListener('click', function (e) { var b = e.target.closest('[data-w]'); if (!b) return; last = b; LBL = PHOTOS; show(+b.getAttribute('data-w')); lb.classList.add('on'); $('lbX').focus(); });
   })();
-  function close() { lb.classList.remove('on'); if (last) last.focus(); }
-  $('lbX').addEventListener('click', close);
-  $('lbP').addEventListener('click', function () { show(cur - 1); });
-  $('lbN').addEventListener('click', function () { show(cur + 1); });
-  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
-  document.addEventListener('keydown', function (e) {
-    if (!lb.classList.contains('on')) return;
-    if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') show(cur - 1); else if (e.key === 'ArrowRight') show(cur + 1);
-  });
-  var sx = 0;
-  lb.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
-  lb.addEventListener('touchend', function (e) { var d = e.changedTouches[0].clientX - sx; if (Math.abs(d) > 50) show(cur + (d < 0 ? 1 : -1)); });
 
   /* 방명록 */
   (function () {
@@ -1120,14 +1137,18 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     function card(a) {
       var raw = a.no.replace(/\D/g, ''), msg = '계좌번호를 복사했어요. 은행 앱에 붙여 넣어 주세요';
       return '<div class="ac"><div class="who"><b>' + e2(a.who) + ' · ' + e2(a.name) + '</b><span>예금주 ' + e2(a.holder || a.name) + '</span></div><div class="bank">' + e2(a.bank) + '</div>' +
-        '<button class="num" type="button" data-copy="' + raw + '" data-msg="' + msg + '" aria-label="' + e2(a.bank) + ' ' + a.no + ' 눌러서 복사">' + String(a.no).split('-').join('<i class="hy" aria-hidden="true">-</i>') + '</button>' +
-        '<div class="bt"><button class="btn solid" type="button" data-copy="' + raw + '" data-msg="' + msg + '">계좌번호 복사</button>' +
-        (MOBILE ? '<button class="btn toss" type="button" data-toss="' + e2(a.toss) + '|' + raw + '">토스로 송금</button><button class="btn tbank" type="button" data-tbank="' + e2(a.toss) + '|' + raw + '">토스뱅크로 송금</button><button class="btn kakao" type="button" data-kakao="' + e2(a.kakao) + '|' + raw + '">카카오페이로 송금</button><button class="btn kbank" type="button" data-kbank="' + raw + '">카카오뱅크로 송금</button>'
+        '<div class="acn"><button class="num" type="button" data-copy="' + raw + '" data-msg="' + msg + '" aria-label="' + e2(a.bank) + ' ' + a.no + ' 눌러서 복사">' + String(a.no).split('-').join('<i class="hy" aria-hidden="true">-</i>') + '</button><button class="cp" type="button" data-copy="' + raw + '" data-msg="' + msg + '">복사</button></div>' +
+        '<div class="bt' + (MOBILE ? '' : ' pc') + '">' +
+        (MOBILE ? '<button class="btn toss" type="button" data-toss="' + e2(a.toss) + '|' + raw + '">토스</button><button class="btn tbank" type="button" data-tbank="' + e2(a.toss) + '|' + raw + '">토스뱅크</button><button class="btn kakao" type="button" data-kakao="' + e2(a.kakao) + '|' + raw + '">카카오페이</button><button class="btn kbank" type="button" data-kbank="' + raw + '">카카오뱅크</button>'
                 : '<button class="btn" type="button" data-copy="' + e2(a.bank + ' ' + a.no + ' ' + (a.holder || a.name)) + '" data-msg="은행·번호·예금주를 복사했어요">전체 복사</button>') + '</div></div>';
     }
-    var note = '<p class="gv-note">토스·토스뱅크·카카오페이·카카오뱅크 버튼은 계좌번호를 복사한 뒤 앱을 열어 줍니다. 앱에서 번호를 붙여 넣어 보내시면 돼요.</p>';
-    $('acInline').innerHTML = ACCTS.map(card).join('') + note;
-    $('acSheet').innerHTML = ACCTS.map(card).join('') + '<p class="gv-note">마음 써 주셔서 고맙습니다.</p>';
+    function grp(side) {
+      var list = ACCTS.filter(function (a) { return a.who.indexOf(side) === 0; });
+      return '<details class="acg"><summary><b>' + side + ' 측</b><i>' + list.map(function (a) { return e2(a.who); }).join(' · ') + '</i></summary>' + list.map(card).join('') + '</details>';
+    }
+    var note = '<p class="gv-note">송금 버튼을 누르면 계좌번호가 복사되고 앱이 열려요.</p>';
+    $('acInline').innerHTML = grp('신랑') + grp('신부') + note;
+    $('acSheet').innerHTML = grp('신랑') + grp('신부') + '<p class="gv-note">마음 써 주셔서 고맙습니다.</p>';
     function appOpen(u) { (window.__openApp || function (x) { location.href = x; })(u); }
     document.addEventListener('click', function (e) {
       var b = e.target.closest('[data-toss]');
