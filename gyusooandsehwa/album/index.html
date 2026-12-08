@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#faf8f4">
 <title>Gyusoo &amp; Sehwa · The Wedding Album</title>
@@ -268,6 +268,25 @@
   .divider { background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 20'><path d='M6 10H58M92 10H144' stroke='%23111' stroke-opacity='.32' stroke-width='.8'/><g transform='translate(75 10)' fill='%23fff' stroke='%23111' stroke-width='.75'><circle cx='0' cy='-4.6' r='4'/><circle cx='4.4' cy='-1.4' r='4'/><circle cx='2.7' cy='3.8' r='4'/><circle cx='-2.7' cy='3.8' r='4'/><circle cx='-4.4' cy='-1.4' r='4'/><circle cx='0' cy='0' r='2.6'/></g><circle cx='75' cy='10' r='1.2' fill='%23a8894f'/></svg>") center / contain no-repeat !important; height: 20px !important; }
   .grid .fx { border: 1px solid #111 !important; background: #fff !important; }
   .when, .acct, .exit, .panel, .pk-row, .rf input, .rf select, .seg span, .venue { border-radius: 0 !important; }
+
+  /* ===== 심플 & 세련: 장식은 덜고 여백과 가는 선으로 ===== */
+  html { touch-action: manipulation; }
+  img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; }
+  .bgm-btn { width: 36px; padding: 0 !important; justify-content: center; border-radius: 50% !important; }
+  .bgm-btn > span:not(.beq) { display: none; }
+  .k-sub, .k-bus, .k-exp, .k-ktx, .k-air, .k-car, .trv-t, .pk-t { background: none !important; color: #111 !important; border: 1px solid #111 !important; }
+  .pk-note { background: none !important; color: #111 !important; border: 1px solid rgba(17,17,17,0.18) !important; border-left: 2px solid #a8894f !important; font-weight: 500 !important; text-align: left !important; }
+  .acct { padding: 14px 0 0 !important; margin: 0 0 16px !important; border: 0 !important; border-top: 1px solid rgba(17,17,17,0.1) !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; }
+  .acn { display: flex; align-items: center; gap: 10px; margin-top: 2px; }
+  .acn .num { flex: 1; min-width: 0; width: auto !important; margin: 0 !important; }
+  .acn .cp { flex-shrink: 0; height: 30px; padding: 0 12px; border: 1px solid #111; border-radius: 0; background: #111; color: #fff; font: inherit; font-size: 0.76rem; letter-spacing: 0.04em; cursor: pointer; }
+  .acct .btns { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px !important; margin-top: 10px !important; }
+  .acct .btns.pc { grid-template-columns: 1fr; }
+  .acct .btns.m > :first-child { grid-column: auto !important; }
+  .acct .btns .btn { min-height: 34px !important; padding: 0 2px !important; font-size: 0.74rem !important; font-weight: 500 !important; letter-spacing: 0.02em !important; white-space: nowrap; background: #fff !important; color: #111 !important; border: 1px solid rgba(17,17,17,0.26) !important; box-shadow: none !important; }
+  .acct .btns .btn.solid { background: #111 !important; color: #fff !important; border-color: #111 !important; }
+  .acct .btns .btn.toss::before, .acct .btns .btn.tbank::before, .acct .btns .btn.kakao::before, .acct .btns .btn.kbank::before { content: ""; flex-shrink: 0; width: 6px; height: 6px; margin-right: 6px; border-radius: 50%; background: #0064ff; }
+  .acct .btns .btn.kakao::before, .acct .btns .btn.kbank::before { background: #f2c200; }
 </style>
 </head>
 <body>
@@ -404,13 +423,6 @@
 </div>
 
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
-  <button class="x2" type="button" id="lbX" aria-label="닫기">×</button>
-  <button class="pv" type="button" id="lbP" aria-label="이전 사진">‹</button>
-  <img id="lbImg" alt="">
-  <p id="lbCap"></p>
-  <button class="nx" type="button" id="lbN" aria-label="다음 사진">›</button>
-</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="../ring3d.js"></script>
@@ -505,24 +517,27 @@
     return '<span class="r3-ph"><img src="' + src(g[0]) + '" alt="' + esc(g[1]) + '" decoding="async" draggable="false"><span class="r3-cap">' + esc(g[1]) + '<small>' + esc(koOf(g[1])) + '</small></span></span>' +
       '<span class="r3-tag"><b>No. ' + (i + 1) + '</b><i>With love</i></span>';
   }
-  function openG(i, el) { lastLb = el; showLb(i); $('lb').classList.add('on'); document.body.style.overflow = 'hidden'; $('lbX').focus(); }
   var ring3 = window.Ring3D ? Ring3D({ root: $('r3'), info: $('r3Info'), items: GALLERY, card: gCard,
-    caption: function (i) { return { e: GALLERY[i][1], k: koOf(GALLERY[i][1]) }; }, onOpen: openG,
-    paused: function () { return $('lb').classList.contains('on'); } }) : null;
+    caption: function (i) { return { e: GALLERY[i][1], k: koOf(GALLERY[i][1]) }; } }) : null;
   if (window.Preview4) Preview4({ root: $('pv'), items: GALLERY, thumb: function (n) { return '../t/' + n + '.jpg'; }, first: 7,
-    onOpen: function (i, el) { if (ring3) ring3.goTo(i, true); openG(i, el); } });
+    onOpen: function (i) {   /* 누르면 위 3D 갤러리가 그 사진으로 돌아감 (사진 확대 없음) */
+      if (!ring3) return;
+      var r = $('r3').getBoundingClientRect(), away = r.top < 0 || r.bottom > innerHeight;
+      if (away) $('r3').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      setTimeout(function () { ring3.goTo(i); }, away ? 380 : 0);
+    } });
 
   /* 계좌 (아래 고정 바 시트 + 07 트랙 같은 카드) */
   function acctHtml(a) {
     var raw = a.no.replace(/\D/g, '');
     return '<div class="acct"><div class="who"><b>' + esc(a.who) + ' · ' + esc(a.name) + '</b><span>예금주 ' + esc(a.holder || a.name) + '</span></div>' +
       '<div class="bank">' + esc(a.bank) + '</div>' +
-      '<button class="num" type="button" data-copy="' + raw + '" data-msg="계좌번호를 복사했어요. 은행 앱에 붙여 넣어 주세요" aria-label="' + esc(a.bank) + ' ' + a.no + ' 눌러서 복사">' + String(a.no).split('-').join('<i class="hy" aria-hidden="true">-</i>') + '</button>' +
-      '<div class="btns' + (IS_MOBILE ? ' m' : '') + '"><button class="btn solid" type="button" data-copy="' + raw + '" data-msg="계좌번호를 복사했어요. 은행 앱에 붙여 넣어 주세요">계좌번호 복사</button>' +
-      (IS_MOBILE ? '<button class="btn toss" type="button" data-toss="' + esc(a.toss) + '|' + raw + '">토스로 송금</button><button class="btn tbank" type="button" data-tbank="' + esc(a.toss) + '|' + raw + '">토스뱅크로 송금</button><button class="btn kakao" type="button" data-kakao="' + esc(a.kakao || '') + '|' + raw + '">카카오페이로 송금</button><button class="btn kbank" type="button" data-kbank="' + raw + '">카카오뱅크로 송금</button>' : '<button class="btn" type="button" data-copy="' + esc(a.bank + ' ' + a.no + ' ' + (a.holder || a.name)) + '" data-msg="은행·번호·예금주를 복사했어요">전체 복사</button>') +
+      '<div class="acn"><button class="num" type="button" data-copy="' + raw + '" data-msg="계좌번호를 복사했어요. 은행 앱에 붙여 넣어 주세요" aria-label="' + esc(a.bank) + ' ' + a.no + ' 눌러서 복사">' + String(a.no).split('-').join('<i class="hy" aria-hidden="true">-</i>') + '</button><button class="cp" type="button" data-copy="' + raw + '" data-msg="계좌번호를 복사했어요. 은행 앱에 붙여 넣어 주세요">복사</button></div>' +
+      '<div class="btns' + (IS_MOBILE ? ' m' : ' pc') + '">' +
+      (IS_MOBILE ? '<button class="btn toss" type="button" data-toss="' + esc(a.toss) + '|' + raw + '">토스</button><button class="btn tbank" type="button" data-tbank="' + esc(a.toss) + '|' + raw + '">토스뱅크</button><button class="btn kakao" type="button" data-kakao="' + esc(a.kakao || '') + '|' + raw + '">카카오페이</button><button class="btn kbank" type="button" data-kbank="' + raw + '">카카오뱅크</button>' : '<button class="btn" type="button" data-copy="' + esc(a.bank + ' ' + a.no + ' ' + (a.holder || a.name)) + '" data-msg="은행·번호·예금주를 복사했어요">전체 복사</button>') +
       '</div></div>';
   }
-  $('acctInline').innerHTML = ACCTS.map(acctHtml).join('') + '<p class="note">토스·토스뱅크·카카오페이·카카오뱅크 버튼은 계좌번호를 복사한 뒤 앱을 열어 줍니다. 앱에서 번호를 붙여 넣어 보내시면 돼요.</p>';
+  $('acctInline').innerHTML = ACCTS.map(acctHtml).join('') + '<p class="note">송금 버튼을 누르면 계좌번호가 복사되고 앱이 열려요.</p>';
   $('acctSheet').innerHTML = ACCTS.map(acctHtml).join('') + '<p class="note" style="text-align:center">마음 써 주셔서 고맙습니다.</p>';
   function appOpen(u) { (window.__openApp || function (x) { location.href = x; })(u); }
   document.addEventListener('click', function (e) {
@@ -553,8 +568,7 @@
   document.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', close); });
   document.querySelectorAll('.sheet').forEach(function (sh) { sh.addEventListener('click', function (e) { if (e.target === sh || e.target.classList.contains('panel-wrap')) close(); }); });
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') { if (openSheet) close(); else if ($('lb').classList.contains('on')) closeLb(); }
-    if ($('lb').classList.contains('on')) { if (e.key === 'ArrowLeft') showLb(cur - 1); if (e.key === 'ArrowRight') showLb(cur + 1); }
+    if (e.key === 'Escape' && openSheet) close();
   });
 
   /* 공유 */
@@ -564,14 +578,6 @@
     else copy(url, '청첩장 링크를 복사했어요');
   });
 
-  /* 사진 크게 보기 */
-  var cur = 0, lastLb = null;
-  function showLb(i) { cur = (i + GALLERY.length) % GALLERY.length; $('lbImg').src = src(GALLERY[cur][0]); $('lbImg').alt = GALLERY[cur][1]; var lc = $('lbCap'); lc.innerHTML = ''; var e1 = document.createElement('span'); e1.className = 'e'; e1.textContent = GALLERY[cur][1]; var k1 = document.createElement('small'); k1.textContent = koOf(GALLERY[cur][1]); var c1 = document.createElement('em'); c1.textContent = (cur + 1) + ' / ' + GALLERY.length; lc.appendChild(e1); lc.appendChild(k1); lc.appendChild(c1); }
-  function closeLb() { $('lb').classList.remove('on'); document.body.style.overflow = ''; if (lastLb && lastLb.focus) lastLb.focus(); }
-  $('lbX').addEventListener('click', closeLb); $('lbP').addEventListener('click', function () { showLb(cur - 1); }); $('lbN').addEventListener('click', function () { showLb(cur + 1); });
-  $('lb').addEventListener('click', function (e) { if (e.target === $('lb')) closeLb(); });
-  var sx = 0; $('lb').addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
-  $('lb').addEventListener('touchend', function (e) { var d = e.changedTouches[0].clientX - sx; if (Math.abs(d) > 50) showLb(cur + (d < 0 ? 1 : -1)); });
 
 })();
 (function () {

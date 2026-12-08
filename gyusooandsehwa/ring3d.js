@@ -32,7 +32,8 @@
     '.r3p-more span { position: absolute; inset: 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(11,11,11,0.6); color: #fff; }',
     '.r3p-more b { font-family: "Jost", sans-serif; font-weight: 500; font-size: 1.05rem; letter-spacing: 0.04em; }',
     '.r3p-more i { margin-top: 2px; font-style: normal; font-family: "Gowun Dodum", sans-serif; font-size: 0.7rem; }',
-    '.r3p-less { display: block; margin: 14px auto 0; }'
+    '.r3p-less { display: block; margin: 14px auto 0; }',
+    '.r3p-less[hidden] { display: none !important; }'
   ].join('\n');
   function injectCSS() {
     if (document.getElementById('r3css')) return;
@@ -152,13 +153,13 @@
       if (Date.now() - dragged < 350) return;
       var c = e.target.closest('.r3-card'); if (!c) return;
       var sl = slots[+c.getAttribute('data-s')];
-      if (sl.d === 0) o.onOpen(sl.p, c); else go(sl.d);
+      if (sl.d === 0) { if (o.onOpen) o.onOpen(sl.p, c); } else go(sl.d);
     });
     root.addEventListener('keydown', function (e) {
       if (e.target !== root) return;
       if (e.key === 'ArrowRight') { e.preventDefault(); lastTouch = Date.now(); go(1); }
       else if (e.key === 'ArrowLeft') { e.preventDefault(); lastTouch = Date.now(); go(-1); }
-      else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); o.onOpen(front, root); }
+      else if ((e.key === 'Enter' || e.key === ' ') && o.onOpen) { e.preventDefault(); o.onOpen(front, root); }
     });
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { vis = es[0].isIntersecting; }, { threshold: 0.4 }).observe(root); else vis = true;
     /* 가만히 두면 3.4초마다 한 장씩 천천히 돌아감 (움직임 줄이기 설정이면 멈춤) */
