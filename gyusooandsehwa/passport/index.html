@@ -566,8 +566,7 @@
       <div><div class="n" id="cd-m">00</div><div class="u">MIN</div></div>
       <div><div class="n" id="cd-s">00</div><div class="u">SEC</div></div>
     </div>
-    <button class="btn solid more" type="button" id="rsvpOpen" style="margin-top:18px">참석 여부 남기기</button>
-    <div class="btn-row" style="margin-top:8px">
+    <div class="btn-row" style="margin-top:18px">
       <button class="btn" type="button" id="calIcs">캘린더에 저장</button>
       <a class="btn" id="calG" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%86%90%EA%B7%9C%EC%88%98%20%E2%99%A5%20%EB%AC%B8%EC%84%B8%ED%99%94%20%EA%B2%B0%ED%98%BC%EC%8B%9D&amp;dates=20270116T033000Z/20270116T053000Z&amp;location=%EC%96%91%EC%82%B0%20W%EC%9B%A8%EB%94%A9%205%EC%B8%B5%20%ED%8C%B0%EB%A6%AC%EC%8A%A4%ED%99%80%2C%20%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%96%91%EC%82%B0%EC%8B%9C%20%EA%B0%95%EB%B3%80%EB%A1%9C%20438&amp;details=%EC%86%90%EA%B7%9C%EC%88%98%20%C2%B7%20%EB%AC%B8%EC%84%B8%ED%99%94%20%EA%B2%B0%ED%98%BC%EC%8B%9D">구글 캘린더</a>
     </div>
@@ -716,33 +715,10 @@
     </div>
   </section>
 
-  <!-- 참석 여부 남기기 -->
-  <i class="divider" aria-hidden="true"></i>
-  <section class="reveal" id="rsvpSec">
-    <p class="eyebrow"><span class="no">VIII</span>R.S.V.P</p>
-    <h2>참석 여부</h2>
-    <p class="lede">참석 여부를 미리 남겨 주시면<br>정성껏 준비하겠습니다.<br><small class="meal-note">식사는 예식 후 같은 건물 <b>6층 더파티</b>(뷔페)에서 합니다</small></p>
-    <div class="gilt card rv"><span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
-      <form id="rsvpForm" novalidate>
-        <label class="rf"><span>이름</span><input id="rName" type="text" maxlength="20" autocomplete="name"></label>
-        <label class="rf"><span>휴대전화</span><input id="rPhone" type="tel" inputmode="numeric" maxlength="13" placeholder="010-0000-0000" autocomplete="tel"></label>
-        <fieldset class="seg"><legend>참석 여부</legend>
-          <label><input type="radio" name="rAtt" value="참석" checked><span>참석</span></label>
-          <label><input type="radio" name="rAtt" value="미참석"><span>미참석</span></label>
-        </fieldset>
-        <label class="rf" id="rCountSet"><span>본인 포함 인원</span><select id="rCount"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
-        <label class="agree"><input type="checkbox" id="rAgree"><span>참석 확인을 위해 이름·연락처를 수집하는 데 동의합니다. (예식 후 파기)</span></label>
-        <p class="rv-err" id="rsvpErr" role="alert"></p>
-        <button type="submit" class="btn solid" id="rsvpSend">남기기</button>
-      </form>
-      <div class="rv-done" id="rvDone" hidden><div class="ck" aria-hidden="true">✓</div><p>남겨 주셔서 고맙습니다.</p><button class="btn" type="button" id="rvAgain">다시 남기기</button></div>
-    </div>
-  </section>
-
   <!-- 마음 전하실 곳 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <p class="eyebrow"><span class="no">IX</span>With Love</p>
+    <p class="eyebrow"><span class="no">VIII</span>With Love</p>
     <h2>마음 전하실 곳</h2>
     <p class="lede">와 주시는 것만으로 충분합니다.<br>그래도 마음을 전하고 싶은 분들을 위해 적어 둡니다.</p>
     <div class="gilt card" style="padding-top:16px"><span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
@@ -754,7 +730,7 @@
   <!-- 방명록 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <p class="eyebrow"><span class="no">X</span>Guestbook</p>
+    <p class="eyebrow"><span class="no">IX</span>Guestbook</p>
     <h2>축하 한마디</h2>
     <p class="lede">짧은 한 줄이어도 좋아요.<br>오래 꺼내 읽겠습니다.</p>
     <div class="card gb">
@@ -804,9 +780,6 @@
   <button class="nav next" type="button" id="lbN" aria-label="다음 사진">›</button>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<div class="exit" id="exitCard" role="region" aria-label="참석 여부 남기기" hidden>
-  <div class="row"><button class="btn solid" type="button" id="exitYes">참석</button><button class="btn solid" type="button" id="exitNo">미참석</button></div>
-</div>
 <div class="clovers" id="clovers" aria-hidden="true"></div>
 <div class="np" id="np">
   <div class="info"><small>NOW BOARDING</small><b id="npText">D-0 · 1.16 SAT</b></div>
@@ -1115,58 +1088,6 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { if (!started || (!v.dataset.userPaused && !v.ended)) go(); started = true; } else if (!v.paused) v.pause(); }); }, { threshold: 0.35 }).observe(seat);
     else go();
     $('ifePlay').addEventListener('click', function () { v.dataset.userPaused = v.paused ? '1' : ''; });
-  })();
-
-  /* 참석 여부 (R.S.V.P): 페이지 안에서 남기기 + 끝에서 안내 */
-  (function () {
-    var form = $('rsvpForm'); if (!form) return;
-    var err = $('rsvpErr'), cfg = window.FIREBASE_CONFIG || {}, col = null, GROOM = '01040122921';
-    try { if (cfg.apiKey && cfg.projectId && window.firebase) { if (!firebase.apps.length) firebase.initializeApp(cfg); col = firebase.firestore().collection('passport_rsvp'); } } catch (e) { col = null; }
-    function val(n) { var c = form.querySelector('input[name="' + n + '"]:checked'); return c ? c.value : ''; }
-    function sync() { var att = val('rAtt') === '참석'; $('rCountSet').hidden = !att; }
-    form.addEventListener('change', sync); sync();
-    $('rPhone').addEventListener('input', function () {
-      var d = this.value.replace(/\D/g, '').slice(0, 11);
-      this.value = d.length > 7 ? d.slice(0, 3) + '-' + d.slice(3, d.length - 4) + '-' + d.slice(-4) : d.length > 3 ? d.slice(0, 3) + '-' + d.slice(3) : d;
-    });
-    var done = false; try { done = localStorage.getItem('pp-rsvp') === '1'; } catch (e) {}
-    function showDone(on) { $('rvDone').hidden = !on; form.hidden = on; }
-    showDone(done);
-    $('rvAgain').addEventListener('click', function () { done = false; try { localStorage.removeItem('pp-rsvp'); } catch (e) {} showDone(false); $('rName').focus(); });
-    function pick(v) { var r = form.querySelector('input[name="rAtt"][value="' + v + '"]'); if (r) { r.checked = true; sync(); } }
-    function goForm(v) { if (v) pick(v); var sec = $('rsvpSec'); sec.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); setTimeout(function () { if (!done) $('rName').focus({ preventScroll: true }); }, 700); }
-    $('rsvpOpen').addEventListener('click', goForm);
-    form.addEventListener('submit', function (e) {
-      e.preventDefault(); err.textContent = '';
-      var name = $('rName').value.trim(), phone = $('rPhone').value.replace(/\D/g, '');
-      if (!name) { err.textContent = '이름을 적어 주세요.'; $('rName').focus(); return; }
-      if (!/^01\d{8,9}$/.test(phone)) { err.textContent = '휴대전화 번호를 확인해 주세요.'; $('rPhone').focus(); return; }
-      if (!$('rAgree').checked) { err.textContent = '개인정보 수집에 동의해 주세요.'; return; }
-      var att = val('rAtt'), data = { name: name.slice(0, 20), phone: phone, attend: att, meal: '-', count: att === '참석' ? +$('rCount').value : 0 };
-      function ok() { try { localStorage.setItem('pp-rsvp', '1'); } catch (e2) {} done = true; hideExit(); showDone(true); form.reset(); sync(); say('남겨 주셔서 고맙습니다'); }
-      if (col) {
-        $('rsvpSend').disabled = true;
-        data.createdAt = firebase.firestore.FieldValue.serverTimestamp();
-        col.add(data).then(ok, function () { err.textContent = '전송하지 못했어요. 잠시 후 다시 시도해 주세요.'; }).then(function () { $('rsvpSend').disabled = false; });
-      } else {
-        var body = '[참석 회신] ' + data.name + ' / ' + phone.replace(/(\d{3})(\d+)(\d{4})/, '$1-$2-$3') + ' / ' + data.attend + (att === '참석' ? ' / ' + data.count + '명' : '');
-        ok(); location.href = 'sms:' + GROOM + (/iPhone|iPad|iPod/.test(navigator.userAgent) ? '&' : '?') + 'body=' + encodeURIComponent(body);
-      }
-    });
-    /* 끝까지 읽었을 때, 또는 창을 닫으려 할 때(컴퓨터) 한 번만 부드럽게 안내 (팝업창 아님) */
-    var card = $('exitCard'), shown = false;
-    try { shown = sessionStorage.getItem('pp-exit') === '1'; } catch (e) {}
-    function hideExit() { card.classList.remove('on'); setTimeout(function () { card.hidden = true; }, 320); }
-    function showExit() {
-      if (done || shown || document.body.classList.contains('locked')) return;
-      var s = $('rsvpSec').getBoundingClientRect(); if (s.top < innerHeight && s.bottom > 0) return; /* 폼을 보고 있으면 안 띄움 */
-      shown = true; try { sessionStorage.setItem('pp-exit', '1'); } catch (e) {}
-      card.hidden = false; void card.offsetWidth; card.classList.add('on');
-    }
-    $('exitYes').addEventListener('click', function () { hideExit(); goForm('참석'); });
-    $('exitNo').addEventListener('click', function () { hideExit(); goForm('미참석'); });
-    var tk = 0; addEventListener('scroll', function () { if (tk) return; tk = requestAnimationFrame(function () { tk = 0; var left = document.documentElement.scrollHeight - (scrollY + innerHeight); if (left <= 140) showExit(); else if (left > 520 && card.classList.contains('on')) hideExit(); }); }, { passive: true });
-    document.addEventListener('mouseout', function (e) { if (!e.relatedTarget && e.clientY <= 0) showExit(); });
   })();
 
   /* 비행 진행 막대 */
