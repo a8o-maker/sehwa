@@ -520,11 +520,11 @@
   /* 두 사람: 3D 회전 갤러리 + 미리보기(한 줄 4장, 처음 7장 + 더보기) */
   function gCard(i) {
     var g = GALLERY[i];
-    return '<span class="r3-ph"><img src="' + src(g[0]) + '" alt="' + esc(g[1]) + '" decoding="async" draggable="false"><span class="r3-cap">' + esc(g[1]) + '<small>' + esc(koOf(g[1])) + '</small></span></span>' +
+    return '<span class="r3-ph"><img src="' + src(g[0]) + '" alt="' + esc(g[1]) + '" decoding="async" draggable="false"><span class="r3-cap">' + esc(g[1]) + '</span></span>' +
       '<span class="r3-tag"><b>No. ' + (i + 1) + '</b><i>With love</i></span>';
   }
   var ring3 = window.Ring3D ? Ring3D({ root: $('r3'), info: $('r3Info'), items: GALLERY, card: gCard,
-    caption: function (i) { return { e: GALLERY[i][1], k: koOf(GALLERY[i][1]) }; } }) : null;
+    caption: function (i) { return { e: GALLERY[i][1], k: '' }; } }) : null;
   if (window.Preview4) Preview4({ root: $('pv'), items: GALLERY, thumb: function (n) { return '../t/' + n + '.jpg'; }, first: 7,
     onOpen: function (i) {   /* 누르면 위 3D 갤러리가 그 사진으로 돌아감 (사진 확대 없음) */
       if (!ring3) return;
