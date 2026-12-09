@@ -7,7 +7,7 @@
     '.r3::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 8px; height: 22px; background: radial-gradient(ellipse at center, rgba(0,0,0,0.2), transparent 70%); pointer-events: none; }',
     '.r3-stage { position: absolute; inset: 0; -webkit-transform-style: preserve-3d; transform-style: preserve-3d; }',
     '.r3-ring { position: absolute; left: 50%; top: 16px; width: var(--r3w, 150px); height: var(--r3ch, 236px); margin-left: calc(var(--r3w, 150px) / -2); -webkit-transform-style: preserve-3d; transform-style: preserve-3d; }',
-    '.r3-card { position: absolute; inset: 0; display: block; box-sizing: border-box; padding: 5px 5px 0; background: #fff; border: 1px solid #111; -webkit-backface-visibility: hidden; backface-visibility: hidden; cursor: pointer; box-shadow: 0 18px 26px -16px rgba(0,0,0,0.42); }',
+    '.r3-card { position: absolute; inset: 0; display: block; box-sizing: border-box; padding: var(--r3pt, 5px) 5px 0; background: #fff; border: 1px solid #111; -webkit-backface-visibility: hidden; backface-visibility: hidden; cursor: pointer; box-shadow: 0 18px 26px -16px rgba(0,0,0,0.42); }',
     '.r3-ph { position: relative; display: block; overflow: hidden; background: #f2efe9; }',
     '.r3-ph img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; pointer-events: none; -webkit-user-drag: none; user-select: none; }',
     '.r3-ph::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 50%; background: linear-gradient(transparent, rgba(0,0,0,0.62)); pointer-events: none; }',
@@ -63,12 +63,13 @@
       var c = document.createElement('div'); c.className = 'r3-card'; c.setAttribute('data-s', s);
       ring.appendChild(c); slots.push({ el: c, p: -1, d: 0 });
     }
+    var PT = o.padTop || 5; root.style.setProperty('--r3pt', PT + 'px');
     var a = 0, W = 150, R = 240, PX = 140, front = -1, anim = null, drag = null, dragged = 0, lastTouch = 0, vis = false;
 
     function size() {
       var cw = root.clientWidth; if (!cw) return;
       W = Math.round(Math.max(118, Math.min(176, cw * 0.42)));
-      var ch = Math.round((W - 12) * 4 / 3 + 5 + 28);
+      var ch = Math.round((W - 12) * 4 / 3 + PT + 28);
       R = Math.round((W / 2 + 12) / Math.tan(Math.PI / K));
       PX = W * 0.85;
       root.style.setProperty('--r3w', W + 'px'); root.style.setProperty('--r3ch', ch + 'px');
