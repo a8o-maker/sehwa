@@ -399,9 +399,11 @@
   .wall.go .wall-title { opacity: 1; transform: none; }
   .wall-title b { font-family: "Jost", sans-serif; font-style: normal; font-weight: 500; text-transform: uppercase; letter-spacing: 0.16em; font-size: clamp(0.56rem, 2.5vw, 0.7rem); line-height: 1.2; color: #111111; white-space: nowrap; }
   .wall-title small { font-family: "Jost", sans-serif; font-size: 0.46rem; letter-spacing: 0.26em; color: var(--gold); white-space: nowrap; }
-  .wall-down { position: absolute; left: 50%; bottom: 10px; z-index: 2; width: 34px; height: 34px; margin-left: -17px; border-radius: 50%; background: rgba(251,249,245,0.9); color: #161616; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; box-shadow: 0 4px 12px rgba(0,0,0,0.25); pointer-events: none; opacity: 0; transition: opacity 0.6s ease 1.4s; animation: bob 1.8s ease-in-out infinite; }
+  .wall-down { position: absolute; left: 50%; bottom: 16px; z-index: 2; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 12px 24px 10px; border: 0; border-radius: 0; background: rgba(11,11,11,0.84); color: #fff; font: inherit; font-size: 0.88rem; letter-spacing: 0.04em; white-space: nowrap; cursor: pointer; opacity: 0; transition: opacity 0.6s ease 0.9s; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 8px 22px rgba(0,0,0,0.3); -webkit-tap-highlight-color: transparent; }
+  .wall-down i { display: block; width: 9px; height: 9px; margin-bottom: 3px; border-right: 1.5px solid #c9b07a; border-bottom: 1.5px solid #c9b07a; transform: rotate(45deg); animation: wdBounce 1.4s ease-in-out infinite; }
+  @keyframes wdBounce { 0%, 100% { transform: translateY(-2px) rotate(45deg); } 50% { transform: translateY(4px) rotate(45deg); } }
   .wall.go .wall-down { opacity: 1; }
-  @media (prefers-reduced-motion: reduce) { .wall-grid .wt img, .wall-title { transition: none; } .wall-down { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .wall-grid .wt img, .wall-title { transition: none; } .wall-down i { animation: none; } }
   /* 도착지 날씨 · 방문자 수 */
   .wx { margin: 18px auto 0; max-width: 380px; padding: 14px 16px 12px; border-radius: 14px; background: #fffefc; border: 1px solid rgba(17,17,17,0.22); text-align: left; box-shadow: 0 6px 18px rgba(17,17,17,0.06); }
   .wx[hidden], .visits[hidden] { display: none !important; }
@@ -499,6 +501,19 @@
   .ac .bt .btn.toss::before, .ac .bt .btn.tbank::before, .ac .bt .btn.kakao::before, .ac .bt .btn.kbank::before { content: ""; flex-shrink: 0; width: 6px; height: 6px; margin-right: 6px; border-radius: 50%; background: #0064ff; }
   .ac .bt .btn.kakao::before, .ac .bt .btn.kbank::before { background: #f2c200; }
   .gv-note { font-size: 0.76rem !important; }
+
+  /* ===== 첫 화면 안내: 눌러서 열기 · 아래로 내려 읽기 ===== */
+  .cover-wrap { flex-direction: column; gap: 22px; }
+  .pp { width: min(330px, 100%, calc((100vh - 190px) * 0.71)); width: min(330px, 100%, calc((100svh - 190px) * 0.71)); }
+  .open-cta { position: relative; display: inline-flex; flex-direction: column; align-items: center; gap: 3px; padding: 13px 30px 11px 52px; border: 0; border-radius: 0; background: #0b0b0b; color: #fff; font: inherit; cursor: pointer; box-shadow: 0 10px 24px rgba(0,0,0,0.18); animation: ocBob 2.2s ease-in-out infinite; -webkit-tap-highlight-color: transparent; }
+  .open-cta b { font-weight: 600; font-size: 1rem; letter-spacing: 0.06em; }
+  .open-cta small { font-family: "Jost", sans-serif; font-size: 0.56rem; letter-spacing: 0.3em; color: #c9b07a; }
+  .open-cta .oc-dot { position: absolute; left: 22px; top: 50%; width: 11px; height: 11px; margin-top: -5.5px; border-radius: 50%; background: #c9b07a; }
+  .open-cta .oc-dot::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 1.5px solid #c9b07a; animation: ocPing 1.6s ease-out infinite; }
+  @keyframes ocBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+  @keyframes ocPing { 0% { transform: scale(0.55); opacity: 1; } 100% { transform: scale(1.9); opacity: 0; } }
+  .cover-wrap.open .open-cta { opacity: 0; transition: opacity 0.2s ease; }
+  @media (prefers-reduced-motion: reduce) { .open-cta, .open-cta .oc-dot::after { animation: none; } }
 </style>
 </head>
 <body class="locked">
@@ -531,7 +546,7 @@
       <div class="face back"></div>
     </div>
   </div>
-  <p class="tap" id="tapHint" style="position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#161616">TAP TO OPEN · 눌러서 여권 펼치기</p>
+  <button type="button" class="open-cta" id="tapHint"><span class="oc-dot" aria-hidden="true"></span><b>눌러서 청첩장 열기</b><small>TAP TO OPEN</small></button>
 </div>
 
 <main>
@@ -539,7 +554,7 @@
   <!-- 0 첫 화면: 사진 전부 한눈에 -->
   <section class="wall" id="wall" aria-label="청첩장 사진 모아 보기">
     <div class="wall-grid" id="wallGrid"></div>
-    <span class="wall-down" aria-hidden="true">↓</span>
+    <button type="button" class="wall-down" id="wallDown"><span>아래로 내려 읽어 주세요</span><i aria-hidden="true"></i></button>
   </section>
 
   <!-- 1 신원 정보면 -->
@@ -867,6 +882,7 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     setTimeout(function () { cover.classList.add('gone'); document.body.classList.remove('locked'); if (window.__wallFit) window.__wallFit(); }, reduce ? 0 : 550);
   }
   $('lid').addEventListener('click', openPP);
+  $('wallDown').addEventListener('click', function () { var w = $('wall'); window.scrollTo({ top: w.offsetTop + w.offsetHeight - 4, behavior: reduce ? 'auto' : 'smooth' }); });
   $('lid').addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openPP(); } });
   cover.addEventListener('click', openPP);
 
