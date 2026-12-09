@@ -539,6 +539,18 @@
   .dp-bar { margin-top: 12px; padding-top: 10px; border-top: 1px dashed rgba(17,17,17,0.25); }
   .dp-bar .barcode { display: block; width: 100%; height: 38px; flex: none; }
   .dp-bar span { display: block; margin-top: 5px; text-align: center; font-family: "Share Tech Mono", monospace; font-size: 0.64rem; letter-spacing: 0.34em; color: #1a1a1a; }
+
+  /* 도장: 글자를 작게, 한 줄씩 (단어 중간 줄바꿈 없음) */
+  .stamp i, .stamp b { white-space: nowrap !important; }
+  .stamp.round { word-break: normal !important; overflow-wrap: normal !important; }
+  .visa .stamp:not(.round) b { font-size: 0.5rem !important; } .visa .stamp:not(.round) i { font-size: 0.31rem !important; }
+  .visa .stamp.round { width: 90px !important; height: 90px !important; padding: 12px !important; }
+  .visa .stamp.round b { font-size: 0.46rem !important; letter-spacing: 0.02em !important; }
+  .visa .stamp.round i { font-size: 0.32rem !important; letter-spacing: 0.08em !important; }
+  .r3 .stamp:not(.round) b { font-size: 0.36rem !important; } .r3 .stamp:not(.round) i { font-size: 0.24rem !important; }
+  .r3 .stamp.round { width: 58px !important; height: 58px !important; padding: 7px !important; }
+  .r3 .stamp.round b { font-size: 0.31rem !important; letter-spacing: 0.02em !important; }
+  .r3 .stamp.round i { font-size: 0.22rem !important; letter-spacing: 0.06em !important; }
 </style>
 </head>
 <body class="locked">
@@ -979,7 +991,7 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     var right = SIDE[n] ? SIDE[n] === 'r' : (n % 2 === 1), side = right ? (st.round ? 'right:5px' : 'right:9px') : (st.round ? 'left:5px' : 'left:9px'), tp = st.round ? '3px' : '6px';
     return '<span class="r3-ph"><img' + (isBW(n) ? ' class="bw"' : '') + ' src="' + src(n) + '" alt="' + cap + '" decoding="async" draggable="false"><span class="r3-cap">' + cap + '</span></span>' +
       '<span class="r3-tag"><b>N° ' + (i + VISA.length + 1) + '</b><i>' + st.k + '</i></span>' +
-      '<span class="stamp' + (st.round ? ' round' : '') + '" style="--c:' + st.c + ';--r:' + rr + 'deg;top:' + tp + ';' + side + '"><i>' + st.s + '</i><b>' + st.t + '</b><i>' + st.d + '</i></span>';
+      '<span class="stamp' + (st.round ? ' round' : '') + '" style="--c:' + st.c + ';--r:' + rr + 'deg;top:' + tp + ';' + side + '"><i>' + (st.round ? st.s.split(' · ').join('</i><i>') : st.s) + '</i><b>' + st.t + '</b><i>' + st.d + '</i></span>';
   }
   var ring3 = window.Ring3D ? Ring3D({ root: $('r3'), info: $('r3Info'), items: LOG, card: logCard, padTop: 16,
     caption: function (i) { return { e: LOG[i][1], k: '' }; },
