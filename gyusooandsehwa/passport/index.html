@@ -712,41 +712,14 @@
   .np { background: rgba(255,255,255,0.97) !important; border-image: none !important; border-top: 1px solid rgba(17,17,17,0.14) !important; box-shadow: none !important; }
   .np .info b { color: #111 !important; }
   .bgm-btn { border-color: rgba(17,17,17,0.3) !important; box-shadow: none !important; } .bgm-btn .eq i { background: #111 !important; }
-  /* 표지: 흰 여권 */
+  /* 표지 바탕만 흰색 (여권·탑승권은 원래 디자인) */
   .cover-wrap { background: #fff !important; }
-  .pp .inner { background: #fff; box-shadow: none; }
-  .lid .front { background: #fff !important; color: #111 !important; border: 1px solid #111 !important; box-shadow: 0 18px 40px rgba(0,0,0,0.1) !important; }
-  .lid .front::before { border-color: rgba(17,17,17,0.2) !important; }
-  .lid .back { background: #fff !important; border: 1px solid #111; }
-  .cv-em, .cv-chip { color: #111 !important; }
-  .open-cta { background: #fff !important; color: #111 !important; border: 1px solid #111 !important; box-shadow: none !important; padding: 13px 28px 13px 50px !important; }
-  .open-cta .oc-dot { background: #111 !important; } .open-cta .oc-dot::after { border-color: #111 !important; }
   /* 첫 화면 사진 벽 */
   section.wall { background: #fff !important; }
   .wall-title { background: #fff !important; box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 5px #111 !important; }
   .wall-title b, .wall-title small { color: #111 !important; }
   .wall-down { background: rgba(255,255,255,0.95) !important; color: #111 !important; border: 1px solid #111 !important; box-shadow: none !important; }
   .wall-down i { border-color: #111 !important; }
-  /* 신원 정보 */
-  .pd { background: #fff; border: 1px solid #111; box-shadow: none; }
-  .pd::before { display: none; }
-  .pd-title { color: #111; }
-  .pd-photo { border-color: #111; }
-  .pd-f { gap: 18px; }
-  .pf i { color: #444; } .pf b { color: #111; font-size: 0.92rem; }
-  .pd .dp-bar { margin-top: 16px; }
-  .pd .dp-bar .barcode { opacity: 1; background: repeating-linear-gradient(90deg, #111 0 2px, transparent 2px 4px, #111 4px 5px, transparent 5px 8px, #111 8px 11px, transparent 11px 12px) !important; }
-  /* 탑승권 */
-  .bp2 { border: 1px solid #111; box-shadow: none; }
-  .bp2-head { background: #fff; color: #111; border-bottom: 1px solid #111; }
-  .bp2-stripe { display: none !important; }
-  .bp2-ini .pl, .bp2-post { color: #111; }
-  .bp2-post { opacity: 0.5; }
-  .bp2-ini b, .bp2-ini b em, .bp2-ini strong, .bn b, .bp2-cells b, .bp2-meal b { color: #111; }
-  .bp2-ini span, .bn small, .bn small em, .bp2-cells i, .bp2-cells span, .bp2-meal { color: #444; }
-  .bn > i { color: rgba(17,17,17,0.07); }
-  .bp2-cells, .bp2-cells > div { border-color: #111; }
-  .bp2-meal i { border-color: #111; color: #111; }
   /* 달력 · 카운트다운 */
   .cal { background: #fff; color: #111; border: 1px solid #111; }
   .cal::before { display: none; }
@@ -840,11 +813,19 @@
       <div class="pd-body">
         <div class="pd-photo"><img src="../s/97.jpg" alt="남산타워 앞에서 분홍 인형과 함께 웃는 두 사람" style="object-position:50% 55%"></div>
         <div class="pd-f">
-          <div class="pf"><i>신랑 · 신부</i><b>손규수 &amp; 문세화</b></div>
-          <div class="pf"><i>기간만료일</i><b class="en">Till Death Do Us Part</b></div>
+          <div class="pf"><i>종류 / Type</i><b class="en">WEDDING</b></div>
+          <div class="pf"><i>여권번호 / Passport No.</i><b class="en">M202701161230</b></div>
+          <div class="pf"><i>신랑신부 / Groom &amp; Bride</i><b>손규수 &amp; 문세화</b></div>
         </div>
       </div>
-      <div class="dp-bar" aria-hidden="true"><div class="barcode"></div></div>
+      <div class="pd-g">
+        <div class="pf"><i>예식일 / Date</i><b>2027년 1월 16일 토요일</b></div>
+        <div class="pf"><i>시간 / Time</i><b>낮 12시 30분</b></div>
+        <div class="pf"><i>장소 / Place</i><b>양산 W웨딩 / 5층 팰리스 홀</b></div>
+        <div class="pf"><i>기간만료일 / Date of expiry</i><b class="en">Till Death Do Us Part</b></div>
+      </div>
+      <div class="pd-mrz" aria-hidden="true"><span>WE'RE&nbsp;GETTING&nbsp;MARRIED&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</span><span>SON&nbsp;GYUSOO&nbsp;&amp;&nbsp;MOON&nbsp;SEHWA&nbsp;M202701161230&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</span></div>
+      <div class="dp-bar" aria-hidden="true"><div class="barcode"></div><span>M202701161230</span></div>
     </div>
   </section>
 
@@ -863,6 +844,7 @@
           <div class="bn"><i aria-hidden="true">Groom</i><small>故 손현석 · 이수자 <em>의 장남</em></small><b>손규수</b></div>
           <div class="bn"><i aria-hidden="true">Bride</i><small>故 문종문 · 최장심 <em>의 장녀</em></small><b>문세화</b></div>
         </div>
+        <p class="bp2-msg">WITH JOYFUL HEARTS WE ASK YOU TO BE PRESENT ON OUR SPECIAL DAY</p>
         <div class="bp2-cells">
           <div><i>Date</i><span>2027</span><b>01.16</b></div>
           <div><i>Time</i><span>PM</span><b>12:30</b></div>
