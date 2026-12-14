@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<meta name="theme-color" content="#faf8f4">
+<meta name="theme-color" content="#ffffff">
 <title>Wedding Passport · Son Gyusoo &amp; Moon Sehwa</title>
 <meta name="description" content="Wedding Passport of Son Gyusoo &amp; Moon Sehwa — Saturday, January 16, 2027, 12:30 PM, Palace Hall 5F, W Wedding Yangsan">
 <meta property="og:title" content="Wedding Passport · Son Gyusoo ♥ Moon Sehwa">
@@ -691,6 +691,108 @@
   .ac .bt .btn.solid { background: #2c334f !important; border-color: #2c334f !important; }
   .wx { border-color: rgba(44,51,79,0.18) !important; } .wx-top span { color: #5b7fae !important; } .wx-t, .wx-d { color: #22283d !important; }
   .visits b { color: #2c334f !important; }
+  /* ===== 흰 바탕 · 검은 글씨: 색은 빼고 깔끔하게 ===== */
+  :root { --navy: #111; --navy-2: #111; --navy-3: #111; --bg: #fff; --bg-2: #fff; --ink-1: #111; --ink-nv: #111; --ink-mu: #444;
+    --gold: #111; --gold-2: #111; --gold-3: #111; --text: #111; --muted: #444; --line: rgba(17,17,17,0.2);
+    --paper: #fff; --paper-ink: #111; --paper-mute: #444; --mint: #111; --mint-d: #111; --sky: #111;
+    --stamp-r: #111; --stamp-b: #111; --stamp-g: #111; --stamp-p: #111; --foil: linear-gradient(#111, #111); }
+  html, body { background: #fff !important; color: #111 !important; }
+  body::before { display: none !important; }
+  h2, h3, .msg, .msg.qt, .msg.qt2, .addr, .gift-msg, .back-cover p, .gv-sub, .trv-i p { color: #111 !important; }
+  .msg.qt .by { color: #444 !important; }
+  .msg.qt2 { border-top-color: rgba(17,17,17,0.14) !important; }
+  section { padding-top: 64px; }
+  /* 버튼: 흰 바탕 · 검은 선 · 검은 글씨 */
+  .btn, .btn.solid, .ac .bt .btn, .ac .bt .btn.solid, .acn .cp, .np .btn { background: #fff !important; color: #111 !important; border: 1px solid #111 !important; box-shadow: none !important; }
+  .btn:hover, .btn:focus-visible { background: #f2f2f2 !important; }
+  .ac .bt .btn::before { display: none !important; }
+  .toast { background: #fff !important; color: #111 !important; border: 1px solid #111; box-shadow: 0 6px 18px rgba(0,0,0,0.12); }
+  .divider { background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 20'><path d='M6 10H58M92 10H144' stroke='%23111' stroke-opacity='.3' stroke-width='1'/><g transform='translate(65.4 .4) scale(.8)'><path transform='rotate(90 12 12)' fill='%23111' d='M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z'/></g></svg>") center / contain no-repeat !important; }
+  .flight i { background: #111 !important; } .flight svg path { fill: #111 !important; }
+  .np { background: rgba(255,255,255,0.97) !important; border-image: none !important; border-top: 1px solid rgba(17,17,17,0.14) !important; box-shadow: none !important; }
+  .np .info b { color: #111 !important; }
+  .bgm-btn { border-color: rgba(17,17,17,0.3) !important; box-shadow: none !important; } .bgm-btn .eq i { background: #111 !important; }
+  /* 표지: 흰 여권 */
+  .cover-wrap { background: #fff !important; }
+  .pp .inner { background: #fff; box-shadow: none; }
+  .lid .front { background: #fff !important; color: #111 !important; border: 1px solid #111 !important; box-shadow: 0 18px 40px rgba(0,0,0,0.1) !important; }
+  .lid .front::before { border-color: rgba(17,17,17,0.2) !important; }
+  .lid .back { background: #fff !important; border: 1px solid #111; }
+  .cv-em, .cv-chip { color: #111 !important; }
+  .open-cta { background: #fff !important; color: #111 !important; border: 1px solid #111 !important; box-shadow: none !important; padding: 13px 28px 13px 50px !important; }
+  .open-cta .oc-dot { background: #111 !important; } .open-cta .oc-dot::after { border-color: #111 !important; }
+  /* 첫 화면 사진 벽 */
+  section.wall { background: #fff !important; }
+  .wall-title { background: #fff !important; box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 5px #111 !important; }
+  .wall-title b, .wall-title small { color: #111 !important; }
+  .wall-down { background: rgba(255,255,255,0.95) !important; color: #111 !important; border: 1px solid #111 !important; box-shadow: none !important; }
+  .wall-down i { border-color: #111 !important; }
+  /* 신원 정보 */
+  .pd { background: #fff; border: 1px solid #111; box-shadow: none; }
+  .pd::before { display: none; }
+  .pd-title { color: #111; }
+  .pd-photo { border-color: #111; }
+  .pd-f { gap: 18px; }
+  .pf i { color: #444; } .pf b { color: #111; font-size: 0.92rem; }
+  .pd .dp-bar { margin-top: 16px; }
+  .pd .dp-bar .barcode { opacity: 1; background: repeating-linear-gradient(90deg, #111 0 2px, transparent 2px 4px, #111 4px 5px, transparent 5px 8px, #111 8px 11px, transparent 11px 12px) !important; }
+  /* 탑승권 */
+  .bp2 { border: 1px solid #111; box-shadow: none; }
+  .bp2-head { background: #fff; color: #111; border-bottom: 1px solid #111; }
+  .bp2-stripe { display: none !important; }
+  .bp2-ini .pl, .bp2-post { color: #111; }
+  .bp2-post { opacity: 0.5; }
+  .bp2-ini b, .bp2-ini b em, .bp2-ini strong, .bn b, .bp2-cells b, .bp2-meal b { color: #111; }
+  .bp2-ini span, .bn small, .bn small em, .bp2-cells i, .bp2-cells span, .bp2-meal { color: #444; }
+  .bn > i { color: rgba(17,17,17,0.07); }
+  .bp2-cells, .bp2-cells > div { border-color: #111; }
+  .bp2-meal i { border-color: #111; color: #111; }
+  /* 달력 · 카운트다운 */
+  .cal { background: #fff; color: #111; border: 1px solid #111; }
+  .cal::before { display: none; }
+  .cal-h em, .cal-g .w { color: #444; }
+  .cal-g .on { color: #fff; } .cal-g .on::before { background: #111; border-color: #111; z-index: -1; }
+  .cal-g span { z-index: 0; }
+  .cnt > div { background: #fff !important; border: 1px solid rgba(17,17,17,0.2) !important; }
+  .cnt .n { color: #111 !important; } .cnt .u { color: #444; }
+  /* 사진: 글귀 없이 사진만 */
+  .visa .ph::after, .r3-ph::after { display: none !important; }
+  .visas .visa { padding-bottom: 8px; }
+  .r3-card { border-color: #111 !important; }
+  .r3-info { min-height: 0 !important; } .r3-info .ct { color: #444 !important; } .r3-info .e:empty { display: none; }
+  .r3p-t { border-color: rgba(17,17,17,0.45) !important; } .r3p-t.on { border-color: #111 !important; box-shadow: 0 0 0 1px #111 !important; }
+  .r3p-more span { background: rgba(255,255,255,0.85) !important; color: #111 !important; }
+  /* 오시는 길 */
+  .loc-tel { border-color: #111; color: #111; }
+  .k-sub, .k-bus, .k-exp, .k-ktx, .k-air, .k-car, .pk-t { background: #fff !important; color: #111 !important; border: 1px solid #111 !important; }
+  .trv { margin-top: 16px; padding-top: 4px; border-top: 0; }
+  .trv-i { padding: 9px 0; align-items: center; }
+  .floors i { border-color: #111 !important; }
+  .map-sat { box-shadow: none; border: 1px solid rgba(17,17,17,0.2); }
+  .pk-lead { color: #111; font-weight: 600; font-size: 0.95rem; }
+  .pk-row { background: #fff; border-color: rgba(17,17,17,0.2); }
+  .pk-tx i { color: #111 !important; font-weight: 700; } .pk-tx span { color: #444; font-size: 0.88rem; }
+  .pk-note { border: 1px solid rgba(17,17,17,0.2) !important; border-left: 2px solid #111 !important; color: #111 !important; font-size: 0.9rem !important; }
+  .wx { background: #fff !important; border-color: rgba(17,17,17,0.2) !important; box-shadow: none !important; }
+  .wx-top, .wx-top span, .wx-t, .wx-d { color: #111 !important; } .wx-t small { color: #444; }
+  .wx-top span { letter-spacing: 0.02em !important; }
+  .wx-ic { stroke: #111 !important; } .wx-ic g { stroke: #111 !important; }
+  /* 마음 전하실 곳 */
+  .acg > summary b, .acg:first-of-type > summary b, .acg:nth-of-type(2) > summary b { color: #111 !important; }
+  .acg > summary i, .ac .who span { color: #444; }
+  .ac .bank, .ac .num .hy { color: #444 !important; }
+  .gv-panel { background: #fff !important; }
+  /* 방명록 */
+  .wt-scene { padding: 8px 12px 4px; margin-top: 22px; }
+  .wt-ava { background: #fff !important; }
+  .wt-row.r .wt-bub { background: #fff; } .wt-row.r .wt-bub::after { border-left-color: #fff; }
+  /* 뒤표지 · 선물 */
+  .back-cover .emblem { color: #111 !important; }
+  .sg.foil-text { color: #111 !important; -webkit-text-fill-color: #111; }
+  .visits, .visits span, .visits i { color: #444 !important; } .visits b { color: #111 !important; }
+  .gift { margin-top: 24px; }
+  .gift-clover svg { filter: none !important; }
+  .gift-sub { color: #444 !important; text-transform: none !important; letter-spacing: 0.04em !important; font-family: "Gowun Dodum", sans-serif !important; font-size: 0.86rem !important; min-height: 1.4em; }
 </style>
 </head>
 <body class="locked">
@@ -714,7 +816,7 @@
       <div class="face back"></div>
     </div>
   </div>
-  <button type="button" class="open-cta" id="tapHint"><span class="oc-dot" aria-hidden="true"></span><b>눌러서 청첩장 열기</b><small>TAP TO OPEN</small></button>
+  <button type="button" class="open-cta" id="tapHint"><span class="oc-dot" aria-hidden="true"></span><b>눌러서 청첩장 열기</b></button>
 </div>
 
 <main>
@@ -722,41 +824,29 @@
   <!-- 0 첫 화면: 사진 전부 한눈에 -->
   <section class="wall" id="wall" aria-label="청첩장 사진 모아 보기">
     <div class="wall-grid" id="wallGrid"></div>
-    <button type="button" class="wall-down" id="wallDown"><span>아래로 내려 읽어 주세요</span><i aria-hidden="true"></i></button>
+    <button type="button" class="wall-down" id="wallDown"><span>아래로 내려 주세요</span><i aria-hidden="true"></i></button>
   </section>
 
   <!-- 1 신원 정보면 -->
   <section class="reveal">
-    <p class="eyebrow"><span class="no">I</span>Identity</p>
     <h2>신원 정보</h2>
-    <p class="lede">서로 다른 이름으로 살아왔지만<br>이제 같은 목적지를 적습니다.</p>
     <div class="pd">
       <div class="pd-title">WEDDING INVITATION</div>
       <div class="pd-body">
         <div class="pd-photo"><img src="../s/97.jpg" alt="남산타워 앞에서 분홍 인형과 함께 웃는 두 사람" style="object-position:50% 55%"></div>
         <div class="pd-f">
-          <div class="pf"><i>종류 / Type</i><b class="en">WEDDING</b></div>
-          <div class="pf"><i>여권번호 / Passport No.</i><b class="en">M202701161230</b></div>
-          <div class="pf"><i>신랑신부 / Groom &amp; Bride</i><b>손규수 &amp; 문세화</b></div>
+          <div class="pf"><i>신랑 · 신부</i><b>손규수 &amp; 문세화</b></div>
+          <div class="pf"><i>기간만료일</i><b class="en">Till Death Do Us Part</b></div>
         </div>
       </div>
-      <div class="pd-g">
-        <div class="pf"><i>예식일 / Date</i><b>2027년 1월 16일 토요일</b></div>
-        <div class="pf"><i>시간 / Time</i><b>낮 12시 30분</b></div>
-        <div class="pf"><i>장소 / Place</i><b>양산 W웨딩 / 5층 팰리스 홀</b></div>
-        <div class="pf"><i>기간만료일 / Date of expiry</i><b class="en">Till Death Do Us Part</b></div>
-      </div>
-      <div class="pd-mrz" aria-hidden="true"><span>WE'RE&nbsp;GETTING&nbsp;MARRIED&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</span><span>SON&nbsp;GYUSOO&nbsp;&amp;&nbsp;MOON&nbsp;SEHWA&nbsp;M202701161230&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</span></div>
-      <div class="dp-bar" aria-hidden="true"><div class="barcode"></div><span>M202701161230</span></div>
+      <div class="dp-bar" aria-hidden="true"><div class="barcode"></div></div>
     </div>
   </section>
 
   <!-- 2 탑승권 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <p class="eyebrow"><span class="no">II</span>Boarding Pass</p>
     <h2>결혼식 탑승권</h2>
-    <p class="lede">따로 정해진 좌석은 없어요.<br>와 주시는 자리가 가장 좋은 자리입니다.</p>
     <div class="bp2">
       <div class="bp2-head"><span>BOARDING PASS</span><span>WE&rsquo;RE GETTING MARRIED</span><i class="bp2-stripe" aria-hidden="true"></i></div>
       <div class="bp2-body">
@@ -768,7 +858,6 @@
           <div class="bn"><i aria-hidden="true">Groom</i><small>故 손현석 · 이수자 <em>의 장남</em></small><b>손규수</b></div>
           <div class="bn"><i aria-hidden="true">Bride</i><small>故 문종문 · 최장심 <em>의 장녀</em></small><b>문세화</b></div>
         </div>
-        <p class="bp2-msg">WITH JOYFUL HEARTS WE ASK YOU TO BE PRESENT ON OUR SPECIAL DAY</p>
         <div class="bp2-cells">
           <div><i>Date</i><span>2027</span><b>01.16</b></div>
           <div><i>Time</i><span>PM</span><b>12:30</b></div>
@@ -780,7 +869,6 @@
     <div class="cal" aria-label="2027년 1월 달력, 16일 토요일 결혼식">
       <div class="cal-h"><b>01</b><span>January</span><em>2027</em></div>
       <div class="cal-g"><span class="w">S</span><span class="w">M</span><span class="w">T</span><span class="w">W</span><span class="w">T</span><span class="w">F</span><span class="w">S</span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span class="b"></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span class="on">16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div>
-      <p class="cal-t">2027년 1월 16일 토요일 낮 12시 30분<br>양산 W웨딩 / 5층 팰리스 홀</p>
     </div>
     <div class="cnt" aria-label="결혼식까지 남은 시간">
       <div><div class="n" id="cd-d">0</div><div class="u">DAYS</div></div>
@@ -797,16 +885,15 @@
   <!-- 3 초대의 글 · 양가 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <p class="eyebrow"><span class="no">III</span>Invitation</p>
     <h2>초대의 글</h2>
     <div class="gilt card"><span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
-      <p class="msg qt">대부분의 소설에서는 결혼이 줄거리의 끝이다.<br>하지만 인생에서는 결혼이 줄거리의 시작이다.<span class="by">- 프랑스 극작가 몰리에르 -</span></p>
-      <p class="msg qt2">이제 두 사람의 새로운 이야기가 시작됩니다.<br>아름다운 이야기를 만들어 갈 수 있도록<br>축복해 주세요.</p>
+      <p class="msg qt">대부분의 소설에서는 결혼이 줄거리의 끝이다.<br>하지만 인생에서는 결혼이 줄거리의 시작이다.<span class="by">몰리에르</span></p>
+      <p class="msg qt2">이제 시작되는 두 사람의 이야기를<br>축복해 주세요.</p>
       <div class="btn-row">
-        <a class="btn" href="tel:01040122921">신랑에게 전화</a>
-        <a class="btn" href="sms:01040122921">신랑에게 문자</a>
-        <a class="btn" href="tel:01072037677">신부에게 전화</a>
-        <a class="btn" href="sms:01072037677">신부에게 문자</a>
+        <a class="btn" href="tel:01040122921">신랑 전화</a>
+        <a class="btn" href="sms:01040122921">신랑 문자</a>
+        <a class="btn" href="tel:01072037677">신부 전화</a>
+        <a class="btn" href="sms:01072037677">신부 문자</a>
       </div>
     </div>
   </section>
@@ -814,16 +901,13 @@
   <!-- 4 비자 · 출입국 도장 -->
   <i class="divider" aria-hidden="true"></i>
   <section>
-    <p class="eyebrow reveal"><span class="no">IV</span>Visas &amp; Stamps</p>
     <h2 class="reveal">우리가 지나온 곳</h2>
-    <p class="lede reveal">멀리 가지 않아도 괜찮았어요.<br>둘이 걸으면 그게 여행이었으니까.</p>
     <div class="visas" id="visas"></div>
   </section>
 
   <!-- 5 기내 상영 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <p class="eyebrow"><span class="no">V</span>In-flight Film</p>
     <h2>기내 상영</h2>
     <div class="seat" id="seat">
       <svg class="seat-art" viewBox="0 0 320 540" aria-hidden="true">
@@ -859,11 +943,10 @@
       <div class="ife">
         <video id="ifeVid" muted playsinline preload="metadata" poster="../v/fantastic2.jpg" aria-label="기내 상영: 신랑 성장기 FANTASTIC BABY"></video>
         <div class="ife-glare"></div>
-        <div class="ife-bar"><span class="ife-air">GS AIR</span><span class="ife-tabs"><b class="on">MOVIES</b></span><span class="ife-clock" id="ifeClock">12:30</span></div>
         <div class="ife-big" id="ifeBig" aria-hidden="true">▶</div>
         <div class="ife-info">
           <div class="ife-title" id="ifeTitle">FANTASTIC BABY · 신랑 성장기</div>
-          <div class="ife-meta"><span id="ifeEp">NOW SHOWING</span><span class="ife-t" id="ifeT">0:00</span></div>
+          <div class="ife-meta"><span class="ife-t" id="ifeT">0:00</span></div>
           <div class="ife-prog"><i id="ifeProg"></i></div>
           <div class="ife-ctrl">
             <button type="button" id="ifePrev" aria-label="처음부터">⏮</button>
@@ -879,9 +962,7 @@
   <!-- 6 여행 기록 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <p class="eyebrow"><span class="no">VI</span>Travel Log</p>
     <h2>여행 기록</h2>
-    <p class="lede">잘 나온 사진보다<br>같이 웃던 순간이 더 좋았습니다.</p>
     <div id="r3" aria-label="여행 기록 3D 갤러리 (옆으로 돌려 보기)"></div>
     <p class="r3-info" id="r3Info" aria-live="polite"></p>
     <div id="pv" aria-label="여행 기록 미리보기"></div>
@@ -890,38 +971,34 @@
   <!-- 7 오시는 길 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <p class="eyebrow"><span class="no">VII</span>Route</p>
     <h2>오시는 길</h2>
-    <p class="lede">먼 걸음 해 주시는 만큼<br>더 고마운 마음으로 기다리겠습니다.</p>
     <div class="gilt card"><span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
-      <div class="loc-band"><span>LOCATION</span><i class="bp2-stripe" aria-hidden="true"></i></div>
       <h3>양산 W웨딩 · 5층 팰리스홀</h3>
-      <p class="addr">경상남도 양산시 강변로 438 (중부동 685-7)<br>크리스탈타워 5층</p>
+      <p class="addr">경남 양산시 강변로 438 크리스탈타워</p>
       <a class="loc-tel" href="tel:0553652662">TEL. 055-365-2662</a>
       <p class="floors"><span><i>예식</i><b>5층</b> 팰리스홀</span><span><i>식사</i><b>6층</b> 더파티 · 뷔페</span></p>
-      <div class="map-sat"><iframe title="예식장 위성 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://maps.google.com/maps?q=%EA%B2%BD%EB%82%A8%20%EC%96%91%EC%82%B0%EC%8B%9C%20%EA%B0%95%EB%B3%80%EB%A1%9C%20438&t=k&z=17&hl=ko&output=embed"></iframe><span class="map-tag">SATELLITE · 위성 지도</span></div>
+      <div class="map-sat"><iframe title="예식장 위성 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://maps.google.com/maps?q=%EA%B2%BD%EB%82%A8%20%EC%96%91%EC%82%B0%EC%8B%9C%20%EA%B0%95%EB%B3%80%EB%A1%9C%20438&t=k&z=17&hl=ko&output=embed"></iframe></div>
       <div class="btn-row">
         <a class="btn" href="https://map.naver.com/p/search/%EC%96%91%EC%82%B0%20W%EC%9B%A8%EB%94%A9" target="_blank" rel="noopener">네이버 지도</a>
         <a class="btn" href="https://map.kakao.com/link/search/%EC%96%91%EC%82%B0%20W%EC%9B%A8%EB%94%A9" target="_blank" rel="noopener">카카오맵</a>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%82%A8%20%EC%96%91%EC%82%B0%EC%8B%9C%20%EA%B0%95%EB%B3%80%EB%A1%9C%20438%20%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%83%88%ED%83%80%EC%9B%8C" target="_blank" rel="noopener">구글 위성지도</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%82%A8%20%EC%96%91%EC%82%B0%EC%8B%9C%20%EA%B0%95%EB%B3%80%EB%A1%9C%20438%20%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%83%88%ED%83%80%EC%9B%8C" target="_blank" rel="noopener">구글 지도</a>
         <button class="btn" type="button" data-copy="경상남도 양산시 강변로 438 크리스탈타워 5층" data-msg="주소가 복사되었습니다">주소 복사</button>
       </div>
       <div class="trv">
-        <div class="trv-t">대중교통으로 오시는 길</div>
-        <div class="trv-i"><b class="k-sub">지하철</b><p>부산지하철 2호선 <strong>양산역 1번 · 4번 출구</strong> 이용 → 도보 1분<small>예식장이 역 바로 앞 크리스탈타워에 있어요</small></p></div>
-        <div class="trv-i"><b class="k-bus">시내버스</b><p><strong>16, 17, 24, 24-1, 32, 32-1, 52, 85, 87, 113, 138, 1100번</strong><small>양산역환승센터 정류장 하차 → 도보 2~3분</small></p></div>
-        <div class="trv-i"><b class="k-exp">시외버스</b><p><strong>양산시외버스터미널</strong>(양산역1길 7) 하차 → 도보 5분<small>서울(동서울·남서울), 수원, 동대구, 울산, 창원·마산, 김해, 해운대, 경주, 포항 등에서 와요 · 예매: 버스타고·티머니GO 앱 · 터미널 ☎ 055-366-9812</small></p></div>
-        <div class="trv-i"><b class="k-ktx">KTX</b><p><strong>물금역</strong> 하차 → 택시 약 15분<small>부산역에 내리시면: 지하철 1호선 → 서면 환승 → 2호선 양산역 (약 1시간 10분)</small></p></div>
-        <div class="trv-i"><b class="k-air">비행기</b><p><strong>김해공항</strong> → 부산김해경전철 사상역 → 2호선 양산역 (약 1시간)<small>택시로는 약 35분</small></p></div>
-        <div class="trv-i"><b class="k-car">자가용</b><p>내비게이션에 <strong>양산 W웨딩</strong> 또는 <strong>강변로 438</strong><small>크리스탈타워 지하주차장 · 아래 주차 안내를 봐 주세요</small></p></div>
+        <div class="trv-i"><b class="k-sub">지하철</b><p>2호선 <strong>양산역</strong> 1·4번 출구 앞</p></div>
+        <div class="trv-i"><b class="k-bus">버스</b><p><strong>양산역환승센터</strong> 하차, 도보 3분</p></div>
+        <div class="trv-i"><b class="k-exp">시외버스</b><p><strong>양산시외버스터미널</strong> 하차, 도보 5분</p></div>
+        <div class="trv-i"><b class="k-ktx">KTX</b><p><strong>물금역</strong> 하차, 택시 15분</p></div>
+        <div class="trv-i"><b class="k-air">비행기</b><p><strong>김해공항</strong>에서 경전철·지하철로 약 1시간</p></div>
+        <div class="trv-i"><b class="k-car">자가용</b><p>내비 <strong>양산 W웨딩</strong> 또는 <strong>강변로 438</strong></p></div>
       </div>
       <div class="wx" id="wx" hidden aria-live="polite"></div>
       <div class="pk">
         <div class="pk-t">주차 안내</div>
-        <p class="pk-lead">만차 시, 바로 앞 양산역프라자주차장 이용하면 되세요!</p>
-        <div class="pk-row"><div class="pk-tx"><i>더파티 양산점</i><span>경남 양산시 강변로 438 크리스탈타워 <b>지하주차</b> 이용</span></div><button class="btn" type="button" data-copy="경남 양산시 강변로 438 크리스탈타워" data-msg="주소를 복사했어요">복사</button></div>
-        <div class="pk-row"><div class="pk-tx"><i>양산역프라자</i><span>경남 양산시 양산역7길 10 양산역프라자 <b>지상주차</b> 이용</span></div><button class="btn" type="button" data-copy="경남 양산시 양산역7길 10 양산역프라자" data-msg="주소를 복사했어요">복사</button></div>
-        <p class="pk-note">뷔페 카운터에서 차량 번호 뒤에 4자리 등록 후 출차</p>
+        <p class="pk-lead">만차 시 바로 앞 양산역프라자주차장을 이용해 주세요.</p>
+        <div class="pk-row"><div class="pk-tx"><i>크리스탈타워 지하주차장</i><span>양산시 강변로 438</span></div><button class="btn" type="button" data-copy="경남 양산시 강변로 438 크리스탈타워" data-msg="주소를 복사했어요">복사</button></div>
+        <div class="pk-row"><div class="pk-tx"><i>양산역프라자 지상주차장</i><span>양산시 양산역7길 10</span></div><button class="btn" type="button" data-copy="경남 양산시 양산역7길 10 양산역프라자" data-msg="주소를 복사했어요">복사</button></div>
+        <p class="pk-note">뷔페 카운터에 차량 번호 뒤 4자리를 등록한 뒤 출차해 주세요.</p>
       </div>
     </div>
   </section>
@@ -929,9 +1006,7 @@
   <!-- 마음 전하실 곳 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <p class="eyebrow"><span class="no">VIII</span>With Love</p>
     <h2>마음 전하실 곳</h2>
-    <p class="lede">와 주시는 것만으로 충분합니다.<br>그래도 마음을 전하고 싶은 분들을 위해 적어 둡니다.</p>
     <div class="gilt card" style="padding-top:16px"><span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
       <div id="acInline"></div>
     </div>
@@ -941,13 +1016,11 @@
   <!-- 방명록 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <p class="eyebrow"><span class="no">IX</span>Guestbook</p>
     <h2>축하 한마디</h2>
-    <p class="lede">짧은 한 줄이어도 좋아요.<br>오래 꺼내 읽겠습니다.</p>
     <div class="card gb">
-      <div class="wt-me"><span class="wt-ava" id="gbAva" aria-hidden="true"></span><input id="gbName" type="text" maxlength="20" placeholder="내 이름 (캐릭터가 생겨요)" autocomplete="name"></div>
-      <textarea id="gbText" maxlength="200" rows="3" placeholder="말풍선에 축하 한마디!"></textarea>
-      <div class="gb-row"><span id="gbCount">0 / 200</span><button class="btn solid" type="button" id="gbSend" disabled>말풍선 올리기</button></div>
+      <div class="wt-me"><span class="wt-ava" id="gbAva" aria-hidden="true"></span><input id="gbName" type="text" maxlength="20" placeholder="이름" autocomplete="name"></div>
+      <textarea id="gbText" maxlength="200" rows="3" placeholder="축하 한마디"></textarea>
+      <div class="gb-row"><span id="gbCount">0 / 200</span><button class="btn solid" type="button" id="gbSend" disabled>남기기</button></div>
       <p class="gb-note" id="gbNote" hidden>방명록을 준비하고 있어요. 곧 열립니다.</p>
     </div>
     <div class="gb-list" id="gbList"></div>
@@ -958,16 +1031,15 @@
   <section class="reveal">
     <div class="gilt back-cover"><span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
       <svg class="emblem" style="width:70px;height:70px;margin:0 auto 14px" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="60" cy="60" r="54"/><path d="M60 26v12M56.5 38l3.5 22 3.5-22M60 60v30M34 90h52"/><path d="M48 98c3-4 6-4 12 0 6-4 9-4 12 0-3 5-12 9-12 9s-9-4-12-9z" fill="currentColor" stroke="none"/></svg>
-      <p>여기까지 올 수 있었던 건<br>곁에 있어 준 여러분 덕분입니다.<br>이제 둘이서, 잘 살아 보겠습니다.<br>고맙습니다.</p>
+      <p>곁에 있어 주셔서 고맙습니다.<br>잘 살겠습니다.</p>
       <p class="sg foil-text">Gyusoo &amp; Sehwa</p>
       <p class="visits" id="visits" hidden aria-label="방문자 수"></p>
     </div>
     <div class="gift" id="gift">
-      <p class="eyebrow" style="justify-content:center">A Gift for You</p>
       <button type="button" class="gift-clover" id="giftBtn" aria-label="네잎클로버 받기">
         <svg viewBox="0 0 120 120" aria-hidden="true">
-          <defs><linearGradient id="gcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf1f8"/><stop offset=".5" stop-color="#95bad4"/><stop offset="1" stop-color="#4f6f9a"/></linearGradient></defs>
-          <path d="M60 58c5 22 13 41 30 60" stroke="#95bad4" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+          <defs><linearGradient id="gcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a9a9a"/><stop offset=".55" stop-color="#3a3a3a"/><stop offset="1" stop-color="#111111"/></linearGradient></defs>
+          <path d="M60 58c5 22 13 41 30 60" stroke="#111" stroke-width="3.6" fill="none" stroke-linecap="round"/>
           <g fill="url(#gcg)">
             <g class="lf"><path transform="translate(60 58) rotate(45) scale(2.45)" d="M0 0C-3.2-3.6-11-7.4-11-13.6C-11-18.6-5.4-21-0-15.6C5.4-21 11-18.6 11-13.6C11-7.4 3.2-3.6 0 0Z"/><path transform="translate(60 58) rotate(45) scale(2.45)" d="M0-1V-13.5" stroke="#f8f5ef" stroke-opacity=".55" stroke-width=".5" stroke-linecap="round" fill="none"/></g>
             <g class="lf"><path transform="translate(60 58) rotate(135) scale(2.45)" d="M0 0C-3.2-3.6-11-7.4-11-13.6C-11-18.6-5.4-21-0-15.6C5.4-21 11-18.6 11-13.6C11-7.4 3.2-3.6 0 0Z"/><path transform="translate(60 58) rotate(135) scale(2.45)" d="M0-1V-13.5" stroke="#f8f5ef" stroke-opacity=".55" stroke-width=".5" stroke-linecap="round" fill="none"/></g>
@@ -977,15 +1049,15 @@
           <circle cx="60" cy="58" r="2.6" fill="#f8f5ef"/>
         </svg>
       </button>
-      <p class="gift-msg">이 청첩장을 끝까지 읽어 주신 당신께<br>네잎클로버 선물합니다.</p>
-      <p class="gift-sub" id="giftSub">클로버를 눌러 행운을 받아 가세요</p>
+      <p class="gift-msg">네잎클로버를 눌러 보세요</p>
+      <p class="gift-sub" id="giftSub"></p>
     </div>
   </section>
 </main>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="np" id="np">
-  <div class="info"><small>NOW BOARDING</small><b id="npText">D-0 · 1.16 SAT</b></div>
+  <div class="info"><b id="npText">D-0 · 1.16 SAT</b></div>
   <button class="btn round" type="button" id="npShare" aria-label="청첩장 공유하기">⤴</button>
   <button class="btn solid" type="button" id="giveOpen">마음 보내기</button>
 </div>
@@ -994,7 +1066,7 @@
     <div class="gv-grab" aria-hidden="true"></div>
     <button class="gv-x" type="button" data-gvclose aria-label="닫기">×</button>
     <h2 id="giveT">마음 전하실 곳</h2>
-    <p class="gv-sub">번호를 누르면 복사돼요.<br>은행 앱에 붙여 넣어 보내시면 됩니다.</p>
+    <p class="gv-sub">번호를 누르면 복사돼요.</p>
     <div id="acSheet"></div>
   </div></div>
 </div>
@@ -1055,9 +1127,8 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
   var KO = {"Fate walks through silver grass": "억새밭을 걷는다", "Joy finds us anywhere": "어디서든 즐겁다", "Time-worn doors, new vows": "오래된 가게 앞에서", "Holding on, holding hands": "손을 잡고 있다", "All roads led here": "여기까지 왔다", "Choosing you, every single day": "매일 당신을 고른다", "Of all paths, I chose you": "당신을 골랐다", "A kiss that says forever": "입을 맞춘다", "Love, by heart": "마음으로", "Every sign points to us": "표지판 앞에서", "Two hearts, one horizon": "같은 곳을 본다", "Still choosing you, daily": "오늘도 당신을 고른다", "Golden hours with you": "노을 질 무렵", "Let's run into forever": "같이 뛰자", "Home is in your arms": "안겨 있다", "Two paths became one": "두 길이 하나가 됐다", "Laughing into forever": "웃으며 걷는다", "Hand in hand, for life": "손을 잡고 간다", "Coffee and forever": "커피 한 잔", "Walk with me": "같이 걷자", "Two hearts, one home": "둘이 한 집", "Coffee for two, always": "둘이 마시는 커피", "Laughter is our language": "웃음이 많다", "You make ordinary golden": "평범한 하루", "Walk with me, always": "계속 같이 걷자", "A promise, face to face": "마주 보고 약속한다", "Running toward forever": "달려간다", "Old souls, new beginning": "새로 시작한다", "Love lives in the details": "사소한 것도 좋다", "Hand in hand, for life ♡": "손을 잡고 간다", "Every road led to you": "어느 길이든 같이", "Looking back, still us": "돌아봐도 우리", "Side by side, always": "늘 나란히", "Our story, just begun": "이제 시작이다", "Veil in the autumn wind": "바람에 날리는 베일", "Walking into our vows": "걸어간다", "Palace gates, open hearts": "궁궐 문 앞에서", "Side by side, sunlit": "햇볕 아래 나란히", "Every crosswalk, together": "횡단보도를 같이 건넌다", "The world can wait": "서두르지 않는다", "Hand in hand, unhurried": "손잡고 천천히", "Two shadows, one path": "그림자 두 개, 길 하나", "Under old eaves, new love": "처마 아래에서", "Looking up, together": "같이 올려다본다", "Eyes that say forever": "서로 바라본다", "Before the vow, a smile": "웃고 있다", "Quiet promises": "조용히"};
   function koOf(c) { return KO[String(c).replace(/\s*♡$/, '')] || ''; }
   $('visas').innerHTML = VISA.map(function (v, i) {
-    return '<div class="visa"><div class="ph"><img src="' + src(v.n) + '" alt="' + capOf[v.n] + '" loading="lazy" decoding="async"><p class="line">' + capOf[v.n] + '</p></div>' +
-      '<div class="stamp' + (v.round ? ' round' : '') + '" style="--c:' + v.c + ';--r:' + v.r + ';' + v.pos + '"><i>' + v.s + '</i><b>' + v.t + '</b>' + (v.round ? '<i>' + v.d + '</i><i>AUTUMN 2026</i>' : '<i>' + v.d + ' · AUTUMN 2026</i>') + '</div>' +
-      '<div class="meta"><span>N° ' + (i + 1) + '</span><span>Republic of Love</span></div></div>';
+    return '<div class="visa"><div class="ph"><img src="' + src(v.n) + '" alt="' + capOf[v.n] + '" loading="lazy" decoding="async"></div>' +
+      '<div class="stamp' + (v.round ? ' round' : '') + '" style="--c:' + v.c + ';--r:' + v.r + ';' + v.pos + '"><i>' + v.s + '</i><b>' + v.t + '</b>' + '<i>' + v.d + '</i></div></div>';
   }).join('');
 
   /* 스크롤 등장 */
@@ -1113,12 +1184,10 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
   function logCard(i) {
     var n = LOG[i][0], st = STAMP[placeOf(n)], rr = ((n * 37) % 25) - 12, cap = LOG[i][1];
     var right = SIDE[n] ? SIDE[n] === 'r' : (n % 2 === 1), side = right ? (st.round ? 'right:5px' : 'right:9px') : (st.round ? 'left:5px' : 'left:9px'), tp = st.round ? '3px' : '6px';
-    return '<span class="r3-ph"><img' + (isBW(n) ? ' class="bw"' : '') + ' src="' + src(n) + '" alt="' + cap + '" decoding="async" draggable="false"><span class="r3-cap">' + cap + '</span></span>' +
-      '<span class="r3-tag"><b>N° ' + (i + VISA.length + 1) + '</b><i>' + st.k + '</i></span>' +
-      '<span class="stamp' + (st.round ? ' round' : '') + '" style="--c:' + st.c + ';--r:' + rr + 'deg;top:' + tp + ';' + side + '"><i>' + (st.round ? st.s.split(' · ').join('</i><i>') : st.s) + '</i><b>' + st.t + '</b><i>' + st.d + '</i></span>';
+    return '<span class="r3-ph"><img' + (isBW(n) ? ' class="bw"' : '') + ' src="' + src(n) + '" alt="' + cap + '" decoding="async" draggable="false"></span>';
   }
   var ring3 = window.Ring3D ? Ring3D({ root: $('r3'), info: $('r3Info'), items: LOG, card: logCard, padTop: 16,
-    caption: function (i) { return { e: LOG[i][1], k: '' }; },
+    caption: function () { return { e: '', k: '' }; },
     paused: function () { return document.body.classList.contains('locked'); } }) : null;
   /* 미리보기: 한 줄 4장, 처음 7장 + 더보기 — 누르면 위 3D 갤러리가 그 사진으로 돌아감 (사진 확대 없음) */
   if (window.Preview4) Preview4({ root: $('pv'), items: LOG, thumb: function (n) { return '../t/' + n + '.jpg'; }, isBW: isBW, first: 7,
@@ -1153,7 +1222,7 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
       { name: '정명숙', date: '11.3', text: '우리 문세화 결혼 진심으로 축하한다. 어릴 때부터 예쁘더니 신부 모습은 더 곱구나. 손규수 서방이랑 행복하게 잘 살아라.' }
     ];
     function hashOf(t) { var h = 7; for (var i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) >>> 0; return h; }
-    var BGS = ['#f3e3d3', '#e8e1f2', '#dff0ea', '#f6e7c8', '#e5ecf6', '#f7dede'], SKIN = ['#ffe2cc', '#fde7d6', '#f6dac4', '#f9e0cf'];
+    var BGS = ['#fff'], SKIN = ['#ffe2cc', '#fde7d6', '#f6dac4', '#f9e0cf'];
     var BANG = '<path d="M9.5 24c.5-8.5 6.8-14 14.5-14s14 5.5 14.5 14c-3.8-1.2-7.6-3.6-10.2-7.2-2.9 3.6-9.9 6.4-18.8 7.2z" fill="#111"/>';
     function ava(name) {
       var h = hashOf(name || '?'), hair = h % 4, mouth = (h >> 4) % 3;
@@ -1168,7 +1237,7 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
       return '<div class="wt-row ' + (i % 2 ? 'r' : 'l') + '"><span class="wt-ava" style="--ab:' + avaBg(v.name) + '">' + ava(v.name) + '</span><div class="wt-body"><div class="wt-name">' + esc(v.name) +
         '<time>' + esc(v.date || '') + '</time></div><div class="wt-bub"><p>' + esc(v.text) + '</p></div></div></div>';
     }
-    function scene(items) { return '<div class="wt-scene"><div class="wt-cap">결혼 소식에 축하가 쏟아지는 중…</div><span class="wt-sfx"><svg viewBox="0 0 132 60" aria-hidden="true"><polygon points="128.0,30.0 111.8,35.1 120.9,43.0 101.3,44.1 101.2,53.0 82.7,49.9 73.5,57.8 60.3,51.1 44.0,56.2 39.2,47.5 19.6,48.6 24.3,39.9 5.8,36.7 18.9,30.0 5.8,23.3 24.3,20.1 19.6,11.4 39.2,12.5 44.0,3.8 60.3,8.9 73.5,2.2 82.7,10.1 101.2,7.0 101.3,15.9 120.9,17.0 111.8,24.9" fill="#fff" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/></svg><b>축하해!!</b></span>' + items.map(row).join('') + '</div>'; }
+    function scene(items) { return '<div class="wt-scene">' + items.map(row).join('') + '</div>'; }
     function seedHtml() { return scene(SEED); }
     function me() { var n = nameEl.value.trim(); $('gbAva').innerHTML = ava(n || '?'); $('gbAva').style.setProperty('--ab', avaBg(n || '?')); }
     me(); nameEl.addEventListener('input', me);
@@ -1224,7 +1293,7 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     var tones = ['#111111', '#a8894f', '#3a3a3a', '#c9b07a', '#6b6763'];
     $('giftBtn').addEventListener('click', function () {
       g.classList.remove('got'); void g.offsetWidth; g.classList.add('got');
-      $('giftSub').textContent = '행운이 늘 당신과 함께하기를 🍀';
+      $('giftSub').textContent = '행운이 늘 함께하기를';
       if (reduce || !document.body.animate) return;
       for (var i = 0; i < 26; i++) {
         var el = document.createElement('span'), sz = 14 + Math.random() * 18;
@@ -1245,7 +1314,7 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     function load(i, play) {
       k = (i + list.length) % list.length; loops = 0;
       v.src = list[k].src; v.poster = list[k].poster;
-      $('ifeTitle').textContent = list[k].t; $('ifeEp').textContent = list.length > 1 ? 'EP. ' + (k + 1) + ' / ' + list.length : 'NOW SHOWING';
+      $('ifeTitle').textContent = list[k].t;
       if (play) go();
     }
     function go() { if (v.ended && k === list.length - 1) load(0, false); var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
@@ -1270,8 +1339,6 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     v.addEventListener('play', poke); v.addEventListener('pause', poke);
     box.addEventListener('click', function (e) { if (e.target.closest('.ife-ctrl')) poke(); }, true);
     v.addEventListener('click', function () { if (box.classList.contains('hide-ui')) { poke(); return; } if (v.paused) go(); else v.pause(); });
-    function clock() { var d = new Date(); $('ifeClock').textContent = (d.getHours() < 10 ? '0' : '') + d.getHours() + ':' + (d.getMinutes() < 10 ? '0' : '') + d.getMinutes(); }
-    clock(); setInterval(clock, 30000);
     load(0, false); ui();
     var seat = $('seat');
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { if (!started || (!v.dataset.userPaused && !v.ended)) go(); started = true; } else if (!v.paused) v.pause(); }); }, { threshold: 0.35 }).observe(seat);
@@ -1318,9 +1385,8 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
       var list = ACCTS.filter(function (a) { return a.who.indexOf(side) === 0; });
       return '<details class="acg"><summary><b>' + side + ' 측</b><i>' + list.map(function (a) { return e2(a.who); }).join(' · ') + '</i></summary>' + list.map(card).join('') + '</details>';
     }
-    var note = '<p class="gv-note">송금 버튼을 누르면 계좌번호가 복사되고 앱이 열려요.</p>';
-    $('acInline').innerHTML = grp('신랑') + grp('신부') + note;
-    $('acSheet').innerHTML = grp('신랑') + grp('신부') + '<p class="gv-note">마음 써 주셔서 고맙습니다.</p>';
+    $('acInline').innerHTML = grp('신랑') + grp('신부');
+    $('acSheet').innerHTML = grp('신랑') + grp('신부');
     function appOpen(u) { (window.__openApp || function (x) { location.href = x; })(u); }
     document.addEventListener('click', function (e) {
       var b = e.target.closest('[data-toss]');
@@ -1376,7 +1442,7 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
       if (!seen) { try { localStorage.setItem('gs-seen', today); } catch (e) {} }
       var t = +v[0].value, d = Math.max(+v[1].value, 0), pv = +v[2].value; if (!(t > 0)) return;
       function f(x) { return x.toLocaleString('ko-KR'); }
-      el.innerHTML = '<span>TODAY</span><b>' + f(d) + '</b><i aria-hidden="true"></i><span>TOTAL</span><b>' + f(t) + '</b>' + (pv > 0 ? '<small>누적 조회 ' + f(pv) + '회</small>' : '');
+      el.innerHTML = '<span>TODAY</span><b>' + f(d) + '</b><i aria-hidden="true"></i><span>TOTAL</span><b>' + f(t) + '</b>' + '';
       el.setAttribute('aria-label', '오늘 방문 ' + f(d) + '명, 전체 방문 ' + f(t) + '명');
       el.hidden = false;
     }).catch(function () {});
@@ -1390,8 +1456,8 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     if (days < -0.6) { box.hidden = true; return; }
     var C = '<path d="M14 37h21.5a7.5 7.5 0 0 0 .9-14.95A10.5 10.5 0 0 0 16.2 20.6 8.2 8.2 0 0 0 14 37z"/>';
     var IC = {
-      sun: ['#a8894f', '<circle cx="24" cy="24" r="8.5"/><path d="M24 5v5M24 38v5M5 24h5M38 24h5M10.6 10.6l3.5 3.5M33.9 33.9l3.5 3.5M10.6 37.4l3.5-3.5M33.9 14.1l3.5-3.5"/>'],
-      part: ['#a8894f', '<circle cx="18" cy="17" r="6.5"/><path d="M18 4.5v3M5.5 17h3M9.2 8.2l2.1 2.1M26.8 8.2l-2.1 2.1"/><g stroke="#8a8580">' + C + '</g>'],
+      sun: ['#111', '<circle cx="24" cy="24" r="8.5"/><path d="M24 5v5M24 38v5M5 24h5M38 24h5M10.6 10.6l3.5 3.5M33.9 33.9l3.5 3.5M10.6 37.4l3.5-3.5M33.9 14.1l3.5-3.5"/>'],
+      part: ['#111', '<circle cx="18" cy="17" r="6.5"/><path d="M18 4.5v3M5.5 17h3M9.2 8.2l2.1 2.1M26.8 8.2l-2.1 2.1"/><g stroke="#8a8580">' + C + '</g>'],
       cloud: ['#8a8580', C], fog: ['#8a8580', '<path d="M8 20h32M5 27h38M10 34h28M14 41h20"/>'],
       rain: ['#3a3a3a', '<g stroke="#8a8580">' + C + '</g><path d="M17 41l-2 4M25 41l-2 4M33 41l-2 4"/>'],
       snow: ['#9a9a9a', '<g stroke="#8a8580">' + C + '</g><path d="M17 41.5h.01M25 43.5h.01M33 41.5h.01" stroke-width="3.4"/>']
@@ -1399,22 +1465,17 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     function code(c) { return c === 0 ? ['sun', '맑음'] : c <= 2 ? ['part', '구름 조금'] : c === 3 ? ['cloud', '흐림'] : c <= 48 ? ['fog', '안개'] : c <= 57 ? ['rain', '이슬비'] : c <= 67 ? ['rain', '비'] : c <= 77 ? ['snow', '눈'] : c <= 82 ? ['rain', '소나기'] : c <= 86 ? ['snow', '눈'] : ['rain', '천둥·비']; }
     function svg(k) { return '<svg class="wx-ic" viewBox="0 0 48 48" fill="none" stroke="' + IC[k][0] + '" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[k][1] + '</svg>'; }
     function draw(o) {
-      box.innerHTML = '<div class="wx-top"><b>Venue Weather · 양산 W웨딩</b><span>1.16 SAT 12:30</span></div>' +
-        '<div class="wx-main">' + svg(o.icon) + '<div><div class="wx-t">' + o.hi + '°<small>/ ' + o.lo + '°</small></div><div class="wx-d">' + o.desc + '<i>' + o.sub + '</i></div></div></div>' +
-        '<p class="wx-note">' + o.note + '</p>';
+      box.innerHTML = '<div class="wx-top"><b>예식 날 날씨</b><span>' + o.tag + '</span></div>' +
+        '<div class="wx-main">' + svg(o.icon) + '<div><div class="wx-t">' + o.hi + '°<small>/ ' + o.lo + '°</small></div><div class="wx-d">' + o.desc + '</div></div></div>';
       box.hidden = false;
     }
-    draw({ icon: 'sun', hi: 7, lo: -2, desc: '대체로 맑고 쌀쌀해요', sub: '비·눈 올 확률 약 18% · 따뜻한 겉옷 챙겨 오세요',
-           note: '평년(지난 15년 1월 중순, 예식장 인근 김해공항 관측) 기준이에요. 1월 16일엔 15년 동안 비 온 해가 없었어요. 예식 2주 전부터 실제 예보로 바뀌어요.' });
+    draw({ icon: 'sun', hi: 7, lo: -2, desc: '대체로 맑고 쌀쌀해요', tag: '평년 기준' });
     if (days > 15.5 || !window.fetch) return;
     fetch('https://api.open-meteo.com/v1/forecast?latitude=35.3386&longitude=129.0265&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=temperature_2m&timezone=Asia%2FSeoul&start_date=2027-01-16&end_date=2027-01-16')
       .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); }).then(function (j) {
         var d = j.daily; if (!d || d.weather_code == null || d.weather_code[0] == null) return;
         var w = code(d.weather_code[0]), hi = Math.round(d.temperature_2m_max[0]), lo = Math.round(d.temperature_2m_min[0]), pp = d.precipitation_probability_max[0];
-        var noon = null; if (j.hourly) { var i = j.hourly.time.indexOf('2027-01-16T12:00'); if (i >= 0) noon = Math.round(j.hourly.temperature_2m[i]); }
-        var tip = pp >= 50 ? '우산을 꼭 챙겨 오세요' : hi <= 3 ? '많이 추워요, 따뜻하게 입고 오세요' : '따뜻한 겉옷 챙겨 오세요';
-        draw({ icon: w[0], hi: hi, lo: lo, desc: w[1] + (noon != null ? ' · 예식 시간 ' + noon + '°' : ''), sub: '비·눈 확률 ' + (pp == null ? '-' : pp) + '% · ' + tip,
-               note: '실제 일기 예보예요 (Open-Meteo 기상 모델). 날짜가 가까울수록 더 정확해져요.' });
+        draw({ icon: w[0], hi: hi, lo: lo, desc: w[1] + (pp >= 50 ? ' · 우산 챙겨 오세요' : ''), tag: '실제 예보' });
       }).catch(function () {});
   })();
 </script>
