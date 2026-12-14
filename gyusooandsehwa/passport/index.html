@@ -1372,7 +1372,7 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     }
     function grp(side) {
       var list = ACCTS.filter(function (a) { return a.who.indexOf(side) === 0; });
-      return '<details class="acg"><summary><b>' + side + ' 측</b><i>' + list.map(function (a) { return e2(a.who); }).join(' · ') + '</i></summary>' + list.map(card).join('') + '</details>';
+      return '<details class="acg" open><summary><b>' + side + ' 측</b><i>' + list.map(function (a) { return e2(a.who); }).join(' · ') + '</i></summary>' + list.map(card).join('') + '</details>';
     }
     $('acInline').innerHTML = grp('신랑') + grp('신부');
     $('acSheet').innerHTML = grp('신랑') + grp('신부');
