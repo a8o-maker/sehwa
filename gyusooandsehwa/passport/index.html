@@ -17,7 +17,7 @@
 <meta name="twitter:image" content="https://a8o-maker.github.io/sehwa/gyusooandsehwa/og-thumb-namsan.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Gaegu:wght@700&family=Jost:ital,wght@0,300..700;1,300..600&family=Nanum+Pen+Script&family=Share+Tech+Mono&family=Nanum+Myeongjo:wght@400;700;800&family=Pinyon+Script&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Gaegu:wght@700&family=Jost:ital,wght@0,300..700;1,300..600&family=Nanum+Pen+Script&family=Share+Tech+Mono&family=Nanum+Myeongjo:wght@400;700;800&family=Pinyon+Script&family=Tinos:ital,wght@0,400;0,700;1,400&family=Diphylleia&family=Grandiflora+One&display=swap">
 <style>
   :root {
     --navy: #0b0b0b; --navy-2: #161616; --navy-3: #2b2b2b; --bg: #faf8f4; --bg-2: #fbfaf7; --ink-1: #111111; --ink-nv: #161616; --ink-mu: #6b6763;
@@ -771,9 +771,23 @@
   .wall-title b { white-space: normal !important; line-height: 1.5 !important; font-size: clamp(0.72rem, 3.4vw, 0.92rem) !important; letter-spacing: 0.2em !important; }
   .wall-title small { font-size: 0.56rem !important; letter-spacing: 0.22em !important; }
 
+  /* ===== 선화 큰 배경 + 글꼴 (Grandiflora One · Diphylleia) ===== */
+  html, body { background: #fbfaf8 !important; }
+  .line-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .line-bg img { width: min(124vw, 620px); max-height: 100vh; object-fit: contain; opacity: 0.3; transform: translateY(5vh); }
+  body:not(.locked) .line-bg img { animation: lineIn 2.6s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes lineIn { from { opacity: 0; transform: translateY(7vh) scale(1.05); } to { opacity: 0.3; transform: translateY(5vh) scale(1); } }
+  @media (prefers-reduced-motion: reduce) { body:not(.locked) .line-bg img { animation: none; } }
+  body, .msg, .msg.qt, .msg.qt2, .addr, .gift-msg, .grid2 .v.ko, .f .v small, .visa .line small, .lb p small, .log .cap small, .pk-tx span, .trv-i p { font-family: "Diphylleia", "Gowun Dodum", serif !important; }
+  h2, h3 { font-family: "Grandiflora One", "Nanum Myeongjo", serif !important; font-weight: 400 !important; letter-spacing: 0.05em !important; }
+  h2 { font-size: 1.75rem !important; line-height: 1.35; margin-bottom: 14px !important; }
+  .visas .visa, .bp2 { box-shadow: 0 14px 34px rgba(29,26,23,0.08) !important; }
+  .card, .gilt.card, .back-cover, .wt-scene, .wx, .pk-row, .cnt > div { background: rgba(255,255,255,0.6) !important; }
+  .btn, .btn.solid, .ac .bt .btn, .acn .cp { background: rgba(255,255,255,0.7) !important; }
 </style>
 </head>
 <body class="locked">
+<div class="line-bg" aria-hidden="true"><img src="couple-line.png" alt="" decoding="async"></div>
 
 <!-- 여권 표지 -->
 <div class="cover-wrap" id="cover">
