@@ -799,6 +799,12 @@
 
 <main>
 
+  <!-- 4 비자 · 출입국 도장 -->
+  <section>
+    <h2 class="reveal">우리가 지나온 곳</h2>
+    <div class="visas" id="visas"></div>
+  </section>
+
   <!-- 0 첫 화면: 사진 전부 한눈에 -->
   <section class="wall" id="wall" aria-label="청첩장 사진 모아 보기">
     <div class="wall-grid" id="wallGrid"></div>
@@ -854,22 +860,6 @@
         <a class="btn" href="sms:01072037677">신부 문자</a>
       </div>
     </div>
-  </section>
-
-  <!-- 4 비자 · 출입국 도장 -->
-  <i class="divider" aria-hidden="true"></i>
-  <section>
-    <h2 class="reveal">우리가 지나온 곳</h2>
-    <div class="visas" id="visas"></div>
-  </section>
-
-  <!-- 6 여행 기록 -->
-  <i class="divider" aria-hidden="true"></i>
-  <section class="reveal">
-    <h2>여행 기록</h2>
-    <div id="r3" aria-label="여행 기록 3D 갤러리 (옆으로 돌려 보기)"></div>
-    <p class="r3-info" id="r3Info" aria-live="polite"></p>
-    <div id="pv" aria-label="여행 기록 미리보기"></div>
   </section>
 
   <!-- 7 오시는 길 -->
@@ -1088,11 +1078,11 @@ var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywh
     var right = SIDE[n] ? SIDE[n] === 'r' : (n % 2 === 1), side = right ? (st.round ? 'right:5px' : 'right:9px') : (st.round ? 'left:5px' : 'left:9px'), tp = st.round ? '3px' : '6px';
     return '<span class="r3-ph"><img' + (isBW(n) ? ' class="bw"' : '') + ' src="' + src(n) + '" alt="' + cap + '" decoding="async" draggable="false"></span>';
   }
-  var ring3 = window.Ring3D ? Ring3D({ root: $('r3'), info: $('r3Info'), items: LOG, card: logCard, padTop: 16,
+  var ring3 = (window.Ring3D && $('r3')) ? Ring3D({ root: $('r3'), info: $('r3Info'), items: LOG, card: logCard, padTop: 16,
     caption: function () { return { e: '', k: '' }; },
     paused: function () { return document.body.classList.contains('locked'); } }) : null;
   /* 미리보기: 한 줄 4장, 처음 7장 + 더보기 — 누르면 위 3D 갤러리가 그 사진으로 돌아감 (사진 확대 없음) */
-  if (window.Preview4) Preview4({ root: $('pv'), items: LOG, thumb: function (n) { return '../t/' + n + '.jpg'; }, isBW: isBW, first: 7,
+  if (window.Preview4 && $('pv')) Preview4({ root: $('pv'), items: LOG, thumb: function (n) { return '../t/' + n + '.jpg'; }, isBW: isBW, first: 7,
     onOpen: function (i) {
       if (!ring3) return;
       var r = $('r3').getBoundingClientRect(), away = r.top < 0 || r.bottom > innerHeight;
