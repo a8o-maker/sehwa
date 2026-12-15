@@ -17,7 +17,7 @@
 <meta name="twitter:image" content="https://a8o-maker.github.io/sehwa/gyusooandsehwa/og-thumb-passport.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Gaegu:wght@700&family=Jost:ital,wght@0,300..700;1,300..600&family=Nanum+Pen+Script&family=Share+Tech+Mono&family=Nanum+Myeongjo:wght@400;700;800&family=Pinyon+Script&family=Tinos:ital,wght@0,400;0,700;1,400&family=Nanum+Brush+Script&family=Song+Myung&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Gaegu:wght@700&family=Jost:ital,wght@0,300..700;1,300..600&family=Nanum+Pen+Script&family=Share+Tech+Mono&family=Nanum+Myeongjo:wght@400;700;800&family=Pinyon+Script&family=Tinos:ital,wght@0,400;0,700;1,400&family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap">
 <style>
   :root {
     --navy: #0b0b0b; --navy-2: #161616; --navy-3: #2b2b2b; --bg: #faf8f4; --bg-2: #fbfaf7; --ink-1: #111111; --ink-nv: #161616; --ink-mu: #6b6763;
@@ -811,6 +811,58 @@
   .gift::before { content: ""; position: absolute; z-index: -1; left: -16px; right: -16px; top: -40px; bottom: -30px; pointer-events: none;
     background: url("sea-snorkel.jpg") center 42% / cover no-repeat; opacity: 0.16; filter: saturate(0.75);
     -webkit-mask-image: radial-gradient(ellipse 62% 58% at 50% 48%, #000 35%, transparent 78%); mask-image: radial-gradient(ellipse 62% 58% at 50% 48%, #000 35%, transparent 78%); }
+  /* ===== 최종 정돈: 아이보리 바탕 · 명조 글꼴 · 남색/금색 포인트 ===== */
+  :root { --iv: #f7f3ec; --iv-2: #fffdf9; --ink: #2a2723; --navy: #2c334f; --gold-l: #b0905e; --hair: #e6ddcd; }
+  html, body { background: var(--iv) !important; color: var(--ink) !important; }
+  .line-bg { display: none !important; }
+  .cover-wrap { background: var(--iv) !important; }
+  .np { background: rgba(255,253,249,0.97) !important; border-top: 1px solid var(--hair) !important; box-shadow: 0 -6px 20px rgba(70,52,25,0.05) !important; }
+  .bgm-btn { background: rgba(255,253,249,0.95) !important; border-color: var(--hair) !important; }
+  body, .msg, .msg.qt, .msg.qt2, .addr, .gift-msg, .grid2 .v.ko, .f .v small, .visa .line small, .lb p small, .log .cap small, .pk-tx span, .trv-i p, .btn, .ac .who, .gb-note, .wt-bub p, .wt-name, input, textarea, .back-cover p { font-family: "Gowun Batang", "Nanum Myeongjo", serif !important; }
+  h2, h3 { font-family: "Nanum Myeongjo", serif !important; font-weight: 800 !important; letter-spacing: 0.04em !important; color: var(--ink) !important; }
+  h2 { font-size: 1.45rem !important; line-height: 1.4 !important; margin-bottom: 24px !important; }
+  h3 { font-size: 1.15rem !important; }
+  h2[data-en]::before { content: attr(data-en); display: block; margin-bottom: 4px; font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 500; font-size: 1.12rem; letter-spacing: 0.08em; color: var(--gold-l); }
+  h2[data-en]::after { content: ""; display: block; width: 26px; height: 1px; margin: 14px auto 0; background: var(--gold-l); }
+  h2.hero-t { font-family: "Cormorant Garamond", serif !important; font-style: italic; font-weight: 500 !important; font-size: 2.35rem !important; letter-spacing: 0.01em !important; color: var(--navy) !important; line-height: 1.15 !important; }
+  h2.hero-t::after { content: "Gyusoo  ·  Sehwa  —  2027. 01. 16"; display: block; margin-top: 10px; font-family: "Jost", sans-serif; font-style: normal; font-weight: 400; font-size: 0.66rem; letter-spacing: 0.28em; color: var(--gold-l); }
+  .divider { opacity: 0.7; filter: sepia(1) saturate(0.7) brightness(1.1); }
+  .card, .gilt.card, .back-cover, .gilt.back-cover, .wx, .pk-row, .cnt > div, .ac { background: var(--iv-2) !important; border: 1px solid var(--hair) !important; border-radius: 18px !important; box-shadow: 0 12px 32px rgba(70,52,25,0.06) !important; }
+  .gilt .orn { display: none !important; }
+  .visas .visa { box-shadow: 0 18px 40px rgba(70,52,25,0.14) !important; }
+  .bp2 { box-shadow: 0 18px 40px rgba(44,51,79,0.12) !important; border-radius: 16px !important; }
+  .btn { border-radius: 999px !important; border: 1px solid #d8cbb3 !important; background: var(--iv-2) !important; color: var(--ink) !important; box-shadow: none !important; letter-spacing: 0.03em !important; font-weight: 500; }
+  .btn:active, .btn:hover { background: #f2eadc !important; }
+  .btn.solid { background: var(--navy) !important; color: #fff !important; border-color: var(--navy) !important; letter-spacing: 0.1em !important; }
+  .btn.toss { background: #0064ff !important; border-color: #0064ff !important; color: #fff !important; }
+  .btn.kakao { background: #fee500 !important; border-color: #fee500 !important; color: #191919 !important; }
+  .msg.qt { font-family: "Nanum Myeongjo", serif !important; color: var(--navy) !important; }
+  .msg.qt2 { border-top-color: var(--hair) !important; }
+  .inv-art { display: block; width: 58%; max-width: 230px; height: auto; margin: -4px auto 18px; opacity: 0.88; }
+  .cnt .n { font-family: "Cormorant Garamond", serif !important; font-weight: 500 !important; font-size: 1.7rem !important; color: var(--navy) !important; text-shadow: none !important; }
+  .cnt .u { color: var(--gold-l) !important; }
+  .loc-tel, .pk-t { border-radius: 999px !important; border-color: #d8cbb3 !important; }
+  .ac .who b, .ac .num { color: var(--navy) !important; }
+  .ac .bank { color: var(--gold-l) !important; }
+  /* 방명록: 만화풍 테두리를 걷어내고 부드럽게 */
+  .gb textarea#gbText, .gb input#gbName { border: 1px solid var(--hair) !important; border-radius: 14px !important; box-shadow: none !important; background: #fff !important; padding: 12px 14px !important; font-size: 0.95rem !important; }
+  .gb textarea#gbText:focus, .gb input#gbName:focus { outline: none; border-color: var(--gold-l) !important; }
+  .wt-scene { border: 1px solid var(--hair) !important; border-radius: 18px !important; background: var(--iv-2) !important; box-shadow: 0 12px 32px rgba(70,52,25,0.06) !important; }
+  .wt-cap { border: 0 !important; border-radius: 0 0 12px 0 !important; background: var(--iv) !important; color: var(--gold-l) !important; font-family: "Cormorant Garamond", serif !important; font-style: italic; }
+  .wt-sfx { display: none !important; }
+  .wt-ava { border: 1px solid #d8cbb3 !important; }
+  .wt-name { font-weight: 700 !important; font-size: 0.95rem !important; color: var(--ink) !important; }
+  .wt-bub { border: 1px solid var(--hair) !important; border-radius: 16px !important; background: #fff !important; box-shadow: 0 6px 16px rgba(70,52,25,0.05) !important; }
+  .wt-row.r .wt-bub { background: #fbf6ee !important; }
+  .wt-row.l .wt-bub::before { border-right-color: var(--hair) !important; } .wt-row.r .wt-bub::before { border-left-color: var(--hair) !important; }
+  .wt-row.r .wt-bub::after { border-left-color: #fbf6ee !important; }
+  .gift-clover svg { filter: drop-shadow(0 10px 20px rgba(44,51,79,0.18)) !important; }
+  .acn .cp, .ac .acn .cp { border: 1px solid #d8cbb3 !important; border-radius: 999px !important; background: var(--iv-2) !important; color: var(--ink) !important; }
+  .ac .bt .btn.btn, .bt.pc .btn.btn { border-color: #d8cbb3 !important; background: var(--iv-2) !important; color: var(--ink) !important; }
+  .ac .bt .btn.toss { background: #0064ff !important; border-color: #0064ff !important; color: #fff !important; }
+  .ac .bt .btn.kakao { background: #fee500 !important; border-color: #fee500 !important; color: #191919 !important; }
+  .cnt .n { font-variant-numeric: lining-nums tabular-nums !important; }
+  .gift::before { opacity: 0.13 !important; filter: saturate(1.05) !important; }
 </style>
 </head>
 <body class="locked">
@@ -842,7 +894,7 @@
 
   <!-- 4 비자 · 출입국 도장 -->
   <section>
-    <h2 class="reveal">Bon Voyage, Mr. &amp; Mrs.!</h2>
+    <h2 class="reveal hero-t">Bon Voyage, Mr. &amp; Mrs.!</h2>
     <div class="visas" id="visas"></div>
   </section>
 
@@ -854,7 +906,7 @@
 
   <!-- 2 탑승권 -->
   <section class="reveal">
-    <h2>결혼식 탑승권</h2>
+    <h2 data-en="Boarding Pass">결혼식 탑승권</h2>
     <div class="bp2">
       <div class="bp2-head"><span>BOARDING PASS</span><span>WE&rsquo;RE GETTING MARRIED</span><i class="bp2-stripe" aria-hidden="true"></i></div>
       <div class="bp2-body">
@@ -890,8 +942,9 @@
   <!-- 3 초대의 글 · 양가 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <h2>초대의 글</h2>
+    <h2 data-en="Invitation">초대의 글</h2>
     <div class="gilt card"><span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
+      <img class="inv-art" src="couple-line.png" alt="신랑 신부를 그린 선화" width="1129" height="1131" loading="lazy" decoding="async">
       <p class="msg qt">대부분의 소설에서는 결혼이 줄거리의 끝이다.<br>하지만 인생에서는 결혼이 줄거리의 시작이다.<span class="by">몰리에르</span></p>
       <p class="msg qt2">이제 시작되는 두 사람의 이야기를<br>축복해 주세요.</p>
       <div class="btn-row">
@@ -906,7 +959,7 @@
   <!-- 7 오시는 길 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <h2>오시는 길</h2>
+    <h2 data-en="Location">오시는 길</h2>
     <div class="gilt card"><span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
       <h3>양산 W웨딩 · 5층 팰리스홀</h3>
       <p class="addr">경남 양산시 강변로 438 크리스탈타워</p>
@@ -941,7 +994,7 @@
   <!-- 마음 전하실 곳 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <h2>마음 전하실 곳</h2>
+    <h2 data-en="With Gratitude">마음 전하실 곳</h2>
     <div class="gilt card" style="padding-top:16px"><span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
       <div id="acInline"></div>
     </div>
@@ -951,7 +1004,7 @@
   <!-- 방명록 -->
   <i class="divider" aria-hidden="true"></i>
   <section class="reveal">
-    <h2>축하 한마디</h2>
+    <h2 data-en="Guestbook">축하 한마디</h2>
     <div class="card gb">
       <div class="wt-me"><span class="wt-ava" id="gbAva" aria-hidden="true"></span><input id="gbName" type="text" maxlength="20" placeholder="이름" autocomplete="name"></div>
       <textarea id="gbText" maxlength="200" rows="3" placeholder="축하 한마디"></textarea>
