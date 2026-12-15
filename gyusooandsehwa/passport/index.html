@@ -772,13 +772,13 @@
   .wall-title small { font-size: 0.56rem !important; letter-spacing: 0.22em !important; }
 
   /* ===== 황금빛 바탕 + 선화 큰 배경 + 붓글씨 글꼴 (나눔손글씨 붓 · 송명) ===== */
-  html, body { background: #e6c97b !important; }
-  .line-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; display: flex; align-items: center; justify-content: center; overflow: hidden; background: linear-gradient(165deg, #f8ecc4 0%, #efd690 30%, #e2c06f 58%, #d6ae55 80%, #ecd598 100%); }
-  .line-bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 18%, rgba(255,250,228,0.55), rgba(255,250,228,0) 55%), radial-gradient(ellipse at 80% 90%, rgba(150,105,25,0.18), rgba(150,105,25,0) 60%); }
-  .line-bg img { width: min(124vw, 620px); max-height: 100vh; object-fit: contain; opacity: 0.34; transform: translateY(5vh); }
+  html, body { background: #faf3df !important; }
+  .line-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #fffdf6; }
+  .line-bg::before { content: ""; position: absolute; inset: 0; background: linear-gradient(165deg, #f8ecc4 0%, #efd690 30%, #e2c06f 58%, #d6ae55 80%, #ecd598 100%); opacity: 0.3; }
+  .line-bg img { position: relative; z-index: 1; width: min(124vw, 620px); max-height: 100vh; object-fit: contain; opacity: 0.3; transform: translateY(5vh); }
   body:not(.locked) .line-bg img { animation: lineIn 2.6s cubic-bezier(.2,.7,.2,1) both; }
-  @keyframes lineIn { from { opacity: 0; transform: translateY(7vh) scale(1.05); } to { opacity: 0.34; transform: translateY(5vh) scale(1); } }
-  .cover-wrap { background: linear-gradient(165deg, #f8ecc4 0%, #efd690 30%, #e2c06f 58%, #d6ae55 80%, #ecd598 100%) !important; }
+  @keyframes lineIn { from { opacity: 0; transform: translateY(7vh) scale(1.05); } to { opacity: 0.3; transform: translateY(5vh) scale(1); } }
+  .cover-wrap { background: linear-gradient(165deg, #fdf8ea, #f6e9c6 55%, #f0dfb2) !important; }
   .cover-wrap.open { background: transparent !important; }
   section.wall { background: transparent !important; }
   .np { background: rgba(250,238,200,0.96) !important; border-top: 1px solid rgba(90,60,10,0.25) !important; }
@@ -789,8 +789,10 @@
   h2 { font-size: 2.45rem !important; line-height: 1.2; margin-bottom: 14px !important; }
   h3 { font-size: 1.75rem !important; }
   .visas .visa, .bp2 { box-shadow: 0 16px 36px rgba(90,60,10,0.18) !important; }
-  .card, .gilt.card, .back-cover, .wt-scene, .wx, .pk-row, .cnt > div { background: rgba(255,250,235,0.62) !important; border-color: rgba(90,60,10,0.22) !important; }
-  .btn, .btn.solid, .ac .bt .btn, .acn .cp { background: rgba(255,250,235,0.75) !important; }
+  .card, .gilt.card, .back-cover, .wt-scene, .wx, .pk-row, .cnt > div { background: rgba(255,253,246,0.86) !important; border-color: rgba(90,60,10,0.22) !important; }
+  .btn, .btn.solid, .ac .bt .btn, .acn .cp { background: rgba(255,253,246,0.92) !important; }
+  body, .msg, .addr, .trv-i p, .pk-tx span, .ac .who, .gb-note { color: #111 !important; }
+  .msg, .trv-i p, .addr { font-size: 1rem !important; }
   /* 교통수단 그림 */
   .trv-i { grid-template-columns: 84px 1fr !important; align-items: center !important; }
   .trv-i b.tv { background: none !important; border: 0 !important; padding: 0 !important; color: #1e1406 !important; display: flex; flex-direction: column; align-items: center; gap: 1px; font-size: 0.78rem; }
