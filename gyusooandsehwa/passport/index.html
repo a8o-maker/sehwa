@@ -863,6 +863,8 @@
   .ac .bt .btn.kakao { background: #fee500 !important; border-color: #fee500 !important; color: #191919 !important; }
   .cnt .n { font-variant-numeric: lining-nums tabular-nums !important; }
   .gift::before { opacity: 0.13 !important; filter: saturate(1.05) !important; }
+  .visas .visa .ph { aspect-ratio: 921 / 1059 !important; }
+  .visas .visa .ph img { object-position: center 40%; }
 </style>
 </head>
 <body class="locked">
@@ -1073,7 +1075,7 @@
 var PHOTOS = [[106, "Fate walks through silver grass"], [97, "Joy finds us anywhere"], [136, "Time-worn doors, new vows"], [19, "All roads led here"], [127, "Choosing you, every single day"], [210, "Of all paths, I chose you"], [214, "Love, by heart"], [204, "Every sign points to us"], [211, "Two hearts, one horizon"], [212, "Still choosing you, daily"], [213, "Golden hours with you"], [208, "Let's run into forever"], [201, "Home is in your arms"], [202, "Two paths became one"], [203, "Laughing into forever"], [216, "Hand in hand, for life"], [217, "Coffee and forever"], [218, "Walk with me"], [221, "Two hearts, one home"], [222, "Coffee for two, always"], [224, "Laughter is our language"], [225, "You make ordinary golden"], [226, "Walk with me, always"], [227, "A promise, face to face"], [228, "Running toward forever"], [229, "Old souls, new beginning"], [234, "Love lives in the details"], [236, "Hand in hand, for life ♡"], [237, "Every road led to you"], [238, "Looking back, still us"], [239, "Side by side, always"], [240, "Our story, just begun"], [241, "Veil in the autumn wind"], [242, "Walking into our vows"], [243, "Palace gates, open hearts"], [244, "Side by side, sunlit"], [245, "Every crosswalk, together"], [246, "The world can wait"], [247, "Hand in hand, unhurried"], [248, "Two shadows, one path"], [249, "Under old eaves, new love"], [250, "Looking up, together"], [251, "Eyes that say forever"], [252, "Before the vow, a smile"], [253, "Quiet promises"]];
 (function () {
   function $(id) { return document.getElementById(id); }
-  function src(n) { return '../s/' + (n < 10 ? '0' : '') + n + '.jpg'; }
+  function src(n) { if (n === 106) return 'hero-106.jpg?v=1216'; return '../s/' + (n < 10 ? '0' : '') + n + '.jpg'; }
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* 표지 열기 */
